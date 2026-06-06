@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>كونسبت زون | الحلول الهندسية المتكاملة</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600&family=Cinzel:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body class="font-body antialiased selection:bg-muted-gold selection:text-rich-black">
+    <a href="#main-content"
+        class="absolute -top-16 right-6 z-[60] bg-muted-gold text-rich-black px-4 py-2 text-sm font-semibold rounded focus:top-4 transition-all duration-200">
+        Skip to content
+    </a>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-500 bg-rich-black/90 backdrop-blur-sm border-b border-white/5 py-6"
+        id="navbar">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="transition-transform duration-300 hover:scale-105">
+                <img src="imgs/concept logo.png" alt="كونسبت زون" class="h-12 md:h-16 w-auto object-contain">
+            </a>
+            <button class="md:hidden text-white focus:outline-none" aria-label="القائمة">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+            <div class="hidden md:flex gap-x-8 lg:gap-x-12 text-sm font-light tracking-wide items-center">
+                <a href="#hero"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">الرئيسية</a>
+                <a href="#about"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">عن
+                    الشركة</a>
+                <a href="#services"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">خدماتنا</a>
+                <a href="#projects"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">مشاريعنا</a>
+                <a href="#blog"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">المدونة</a>
+                <a href="#contact"
+                    class="px-6 py-2 border border-muted-gold text-muted-gold hover:bg-muted-gold hover:text-rich-black transition-all duration-500 whitespace-nowrap">تواصل
+                    معنا</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero / About Section -->
+        <header id="hero" class="relative bg-rich-black flex flex-col md:block md:min-h-screen overflow-hidden">
+            <!-- Content Container -->
+            <div
+                class="container mx-auto px-6 relative z-10 pt-32 pb-12 md:pt-0 md:pb-0 md:flex md:items-center md:min-h-screen">
+                <div class="max-w-3xl text-right ml-auto mr-0 space-y-4 flex flex-col items-start">
+                    <!-- Title -->
+                    <div class="w-fit glass-panel px-6 py-3 border-r-4 border-r-muted-gold reveal-on-scroll">
+                        <h1 class="font-heading text-3xl md:text-5xl lg:text-6xl text-pure-white leading-tight">
+                            Concept Zone
+                        </h1>
+                    </div>
+
+                    <!-- Tagline -->
+                    <div class="w-fit glass-panel px-6 py-3 border-r-4 border-r-muted-gold reveal-on-scroll delay-100">
+                        <p class="text-muted-gold font-heading text-xl md:text-2xl">
+                            لكل مشروع هوية .. نجعل كل تصميم يروي حكايته بطابع مميز
+                        </p>
+                    </div>
+
+                    <!-- Description -->
+                    <div
+                        class="w-fit glass-panel px-6 py-4 border-r-4 border-r-muted-gold max-w-2xl reveal-on-scroll delay-200">
+                        <p class="text-off-white text-lg md:text-xl font-light leading-relaxed">
+                            كونسبت زون شركة متخصصة في تقديم الحلول الهندسية المتكاملة، من التصميم المعماري والإنشائي إلى
+                            الإشراف على التنفيذ وأعمال الديكور والتشطيبات الداخلية والخارجية. نضم فريقًا من المهندسين
+                            المعماريين والإنشائيين
+                        </p>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div
+                        class="flex flex-col md:flex-row gap-4 justify-start items-center pt-4 reveal-on-scroll delay-300">
+                        <a href="#contact"
+                            class="w-full md:w-auto inline-block bg-muted-gold text-rich-black px-10 py-4 font-semibold hover:bg-white hover:text-rich-black transition-all duration-500 text-center">
+                            اطلب خدمتك
+                        </a>
+                        <a href="#about"
+                            class="w-full md:w-auto inline-block border border-muted-gold text-muted-gold px-10 py-4 font-semibold hover:bg-muted-gold hover:text-rich-black transition-all duration-500 text-center">
+                            المزيد عنا
+                        </a>
+                    </div>
+
+                    <!-- Professional Experience -->
+                    <div class="pt-6 reveal-on-scroll delay-400">
+                        <div
+                            class="inline-flex items-center gap-4 glass-panel px-6 py-4 border-r-4 border-r-muted-gold">
+                            <span class="font-brand text-4xl text-muted-gold font-bold">10</span>
+                            <div class="flex flex-col text-right">
+                                <span class="text-off-white/90 text-sm font-light">عاما من</span>
+                                <span class="text-muted-gold text-sm font-bold uppercase tracking-widest">الخبرة
+                                    المهنية</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Container -->
+            <div class="relative md:absolute md:inset-0 w-full h-[50vh] md:h-full z-0">
+                <video class="w-full h-full object-cover" autoplay muted loop playsinline aria-hidden="true">
+                    <source
+                        src="imgs/AQO3NIKNrU0jHq_EQkS93ZHP2lzjmGEfIYlqTxQ3AsA7FbdJudFLSGBzNWH78JcgcdHagOf5UGIQlfxZM6Hci6E8UUGcfgJNcGVJpAUipMbOTA.mp4"
+                        type="video/mp4">
+                </video>
+                <div
+                    class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-b from-rich-black/60 via-rich-black/20 to-rich-black">
+                </div>
+            </div>
+        </header>
+
+        <!-- About Section (anchor for المزيد عنا) -->
+        <section id="about" class="py-24 bg-[#0A0C0D] border-t border-white/5">
+            <div class="container mx-auto px-6">
+                <div class="max-w-3xl mx-auto text-center reveal-on-scroll">
+                    <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-8">من الخطوط الأولى إلى التفاصيل
+                        الأخيرة</h2>
+                    <p class="text-off-white/80 text-lg font-light leading-relaxed">
+                        كونسبت زون شركة متخصصة في تقديم الحلول الهندسية المتكاملة، من التصميم المعماري والإنشائي إلى
+                        الإشراف على التنفيذ وأعمال الديكور والتشطيبات الداخلية والخارجية. نضم فريقًا من المهندسين
+                        المعماريين والإنشائيين
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section id="videos" class="py-24 bg-rich-black border-t border-white/5">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12 reveal-on-scroll">
+                    <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-4">شاهد أعمالنا</h2>
+                    <p class="text-off-white/70 font-light">تعرف على مشاريعنا وجودة تنفيذنا</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                    <div class="reveal-on-scroll overflow-hidden rounded-lg border border-white/10 bg-[#0A0C0D]">
+                        <video class="w-full aspect-video object-cover" controls playsinline autoplay muted loop
+                            preload="auto">
+                            <source
+                                src="imgs/AQO3NIKNrU0jHq_EQkS93ZHP2lzjmGEfIYlqTxQ3AsA7FbdJudFLSGBzNWH78JcgcdHagOf5UGIQlfxZM6Hci6E8UUGcfgJNcGVJpAUipMbOTA.mp4"
+                                type="video/mp4">
+                            متصفحك لا يدعم تشغيل الفيديو.
+                        </video>
+                    </div>
+                    <div class="reveal-on-scroll overflow-hidden rounded-lg border border-white/10 bg-[#0A0C0D]">
+                        <video class="w-full aspect-video object-cover" controls playsinline autoplay muted loop
+                            preload="auto">
+                            <source
+                                src="imgs/AQOFSV8LvPPEriXeF07QtBiquvceN-FFWC_vfc69SrKgahYp4HCBcc971vHuY6xrfOZ8smQK0yXxybCaCK8RLUMXHRc7p0eVJdvK171yGej3OQ.mp4"
+                                type="video/mp4">
+                            متصفحك لا يدعم تشغيل الفيديو.
+                        </video>
+                    </div>
+                    <div class="reveal-on-scroll overflow-hidden rounded-lg border border-white/10 bg-[#0A0C0D]">
+                        <video class="w-full aspect-video object-cover" controls playsinline autoplay muted loop
+                            preload="auto">
+                            <source
+                                src="imgs/AQMEJONCQ9YoMU6H53vPqDt0htj579q4I_HRhB12ZI5y45Bb9nXAUCICCZp-nJNehin_SosvsPzAXINp-PFRoJTO9T8O4U49faI.mp4"
+                                type="video/mp4">
+                            متصفحك لا يدعم تشغيل الفيديو.
+                        </video>
+                    </div>
+                    <div class="reveal-on-scroll overflow-hidden rounded-lg border border-white/10 bg-[#0A0C0D]">
+                        <video class="w-full aspect-video object-cover" controls playsinline autoplay muted loop
+                            preload="auto">
+                            <source
+                                src="imgs/AQMzIQkBY_m8bJKbP5xnVi6tc8XlZMf0Q8lEf_wVv5XUDy-YOfcjP4d3P64m_yqiJ_P3PtltXQvkpQVCmk0xwfsNeg8flqLI7aOWsGc.mp4"
+                                type="video/mp4">
+                            متصفحك لا يدعم تشغيل الفيديو.
+                        </video>
+                    </div>
+                    <div class="reveal-on-scroll overflow-hidden rounded-lg border border-white/10 bg-[#0A0C0D]">
+                        <video class="w-full aspect-video object-cover" controls playsinline autoplay muted loop
+                            preload="auto">
+                            <source
+                                src="imgs/AQOC0lz96cQmWWGSE3qY1Nf0EvOOG4LVP8s6hzAM0SxduR9ggZ22IIMP5dLS2t1S_TKNwwC7BNGXEjx63iP5byJf5EiMI8jjrTc.mp4"
+                                type="video/mp4">
+                            متصفحك لا يدعم تشغيل الفيديو.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="py-24 bg-rich-black border-t border-white/5">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 reveal-on-scroll">
+                    <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-4">خدماتنا المميزة</h2>
+                    <p class="text-off-white/70 text-lg max-w-2xl mx-auto font-light">
+                        نقدم حلول التصميم والبناء برؤية إبداعية من الفكرة إلى التنفيذ
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Service 1: Exterior Design -->
+                    <div
+                        class="group glass-panel p-8 hover:bg-muted-gold/[0.03] transition-all ease-in-out duration-500 reveal-on-scroll">
+                        <div class="flex justify-between items-start mb-6">
+                            <h3
+                                class="text-pure-white font-heading text-xl group-hover:text-muted-gold transition-colors">
+                                التصميم الخارجي</h3>
+                            <div class="text-muted-gold w-10 h-10 -mt-1">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M3 21h18M3 7v1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7H3z" />
+                                    <path d="M9 17h1m4 0h1m-7-4h1m4 0h1M9 9h6v12H9z" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="h-44 mb-6 overflow-hidden rounded-sm border border-white/5 relative">
+                            <img src="imgs/service_exterior.png"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-1000">
+                            <div class="absolute inset-0 bg-gradient-to-t from-rich-black/50 to-transparent"></div>
+                        </div>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed">تصاميم واجهات وعمارة خارجية
+                            متميزة تعكس الفخامة والأصالة.</p>
+                    </div>
+
+                    <!-- Service 2: Execution & Supervision -->
+                    <div
+                        class="group glass-panel p-8 hover:bg-muted-gold/[0.03] transition-all ease-in-out duration-500 reveal-on-scroll delay-100">
+                        <div class="flex justify-between items-start mb-6">
+                            <h3
+                                class="text-pure-white font-heading text-xl group-hover:text-muted-gold transition-colors">
+                                التنفيذ والإشراف</h3>
+                            <div class="text-muted-gold w-10 h-10 -mt-1">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    <path d="m9 12 2 2 4-4" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="h-44 mb-6 overflow-hidden rounded-sm border border-white/5 relative">
+                            <img src="imgs/service_supervision.png"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-1000">
+                            <div class="absolute inset-0 bg-gradient-to-t from-rich-black/50 to-transparent"></div>
+                        </div>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed">إشراف هندسي دقيق على كافة مراحل
+                            التنفيذ لضمان أعلى معايير الجودة.</p>
+                    </div>
+
+                    <!-- Service 3: General Consulting -->
+                    <div
+                        class="group glass-panel p-8 hover:bg-muted-gold/[0.03] transition-all ease-in-out duration-500 reveal-on-scroll delay-200">
+                        <div class="flex justify-between items-start mb-6">
+                            <h3
+                                class="text-pure-white font-heading text-xl group-hover:text-muted-gold transition-colors">
+                                خدمات استشارية</h3>
+                            <div class="text-muted-gold w-10 h-10 -mt-1">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="h-44 mb-6 overflow-hidden rounded-sm border border-white/5 relative">
+                            <img src="imgs/service_consulting.png"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-1000">
+                            <div class="absolute inset-0 bg-gradient-to-t from-rich-black/50 to-transparent"></div>
+                        </div>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed">نقدم استشارات هندسية متكاملة
+                            تساعدك في اتخاذ القرارات الصحيحة لمشروعك.</p>
+                    </div>
+
+                    <!-- Service 4: Architecture -->
+                    <div
+                        class="group glass-panel p-8 hover:bg-muted-gold/[0.03] transition-all ease-in-out duration-500 reveal-on-scroll delay-300">
+                        <div class="flex justify-between items-start mb-6">
+                            <h3
+                                class="text-pure-white font-heading text-xl group-hover:text-muted-gold transition-colors">
+                                العمارة والهندسة</h3>
+                            <div class="text-muted-gold w-10 h-10 -mt-1">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m2 22 1-1h3l9-9" />
+                                    <path d="M3 21v-3l9-9" />
+                                    <path d="m15 6 3.4-3.4a2.1 2.1 0 1 1 3 3L18 9l-3-3Z" />
+                                    <path d="m11 10 3-3" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="h-44 mb-6 overflow-hidden rounded-sm border border-white/5 relative">
+                            <img src="imgs/service_architecture.png"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-1000">
+                            <div class="absolute inset-0 bg-gradient-to-t from-rich-black/50 to-transparent"></div>
+                        </div>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed">تصاميم معمارية مبتكرة تجمع بين
+                            الجمال الوظيفي والتميز الفني.</p>
+                    </div>
+
+                    <!-- Service 5: Surveying -->
+                    <div
+                        class="group glass-panel p-8 hover:bg-muted-gold/[0.03] transition-all ease-in-out duration-500 reveal-on-scroll">
+                        <div class="flex justify-between items-start mb-6">
+                            <h3
+                                class="text-pure-white font-heading text-xl group-hover:text-muted-gold transition-colors">
+                                هندسة المساحة</h3>
+                            <div class="text-muted-gold w-10 h-10 -mt-1">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="h-44 mb-6 overflow-hidden rounded-sm border border-white/5 relative">
+                            <img src="imgs/service_surveying.png"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-1000">
+                            <div class="absolute inset-0 bg-gradient-to-t from-rich-black/50 to-transparent"></div>
+                        </div>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed">أعمال مساحة ورصد دقيقة باستخدام
+                            أحدث التقنيات لضمان دقة التنفيذ.</p>
+                    </div>
+
+                    <!-- Service 6: Quantity Surveying -->
+                    <div
+                        class="group glass-panel p-8 hover:bg-muted-gold/[0.03] transition-all ease-in-out duration-500 reveal-on-scroll delay-100">
+                        <div class="flex justify-between items-start mb-6">
+                            <h3
+                                class="text-pure-white font-heading text-xl group-hover:text-muted-gold transition-colors">
+                                حساب الكميات</h3>
+                            <div class="text-muted-gold w-10 h-10 -mt-1">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="4" y="2" width="16" height="20" rx="2" />
+                                    <line x1="8" y1="10" x2="16" y2="10" />
+                                    <line x1="8" y1="14" x2="16" y2="14" />
+                                    <line x1="8" y1="18" x2="16" y2="18" />
+                                    <line x1="8" y1="6" x2="16" y2="6" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="h-44 mb-6 overflow-hidden rounded-sm border border-white/5 relative">
+                            <img src="imgs/service_quantity.png"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-1000">
+                            <div class="absolute inset-0 bg-gradient-to-t from-rich-black/50 to-transparent"></div>
+                        </div>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed">تحليل دقيق للمواد والتكاليف
+                            لضمان إدارة مالية ناجحة لمشروعك.</p>
+                    </div>
+
+                    <!-- Service 7: Structural Design -->
+                    <div
+                        class="group glass-panel p-8 hover:bg-muted-gold/[0.03] transition-all ease-in-out duration-500 reveal-on-scroll delay-200">
+                        <div class="flex justify-between items-start mb-6">
+                            <h3
+                                class="text-pure-white font-heading text-xl group-hover:text-muted-gold transition-colors">
+                                التصميم الإنشائي</h3>
+                            <div class="text-muted-gold w-10 h-10 -mt-1">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 3v18M3 12h18M3 3l18 18M3 21L21 3" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="h-44 mb-6 overflow-hidden rounded-sm border border-white/5 relative">
+                            <img src="imgs/service_structural.png"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-1000">
+                            <div class="absolute inset-0 bg-gradient-to-t from-rich-black/50 to-transparent"></div>
+                        </div>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed">وضع أسس إنشائية صلبة وخرائط
+                            تنفيذية دقيقة تضمن سلامة المنشأة.</p>
+                    </div>
+
+                    <!-- Service 8: Interior Design -->
+                    <div
+                        class="group glass-panel p-8 hover:bg-muted-gold/[0.03] transition-all ease-in-out duration-500 reveal-on-scroll delay-300">
+                        <div class="flex justify-between items-start mb-6">
+                            <h3
+                                class="text-pure-white font-heading text-xl group-hover:text-muted-gold transition-colors">
+                                التصميم الداخلي</h3>
+                            <div class="text-muted-gold w-10 h-10 -mt-1">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 12H3" />
+                                    <path d="M12 3v18" />
+                                    <path d="M5 5l14 14" />
+                                    <path d="M19 5L5 14" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="h-44 mb-6 overflow-hidden rounded-sm border border-white/5 relative">
+                            <img src="imgs/service_interior.png"
+                                class="w-full h-full object-cover group-hover:scale-110 transition-all duration-1000">
+                            <div class="absolute inset-0 bg-gradient-to-t from-rich-black/50 to-transparent"></div>
+                        </div>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed">ديكورات داخلية مبتكرة تضفي لمسة
+                            من الجمال والراحة على مساحتك الخاصة.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-24 bg-[#0A0C0D] border-t border-white/5 overflow-hidden">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal-on-scroll">
+                    <div>
+                        <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-2">مشاريعنا</h2>
+                        <p class="text-off-white/70 font-light">من الرؤية إلى الواقع، نُبدع تصاميم تُلهم وتدوم</p>
+                    </div>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap gap-4 mb-12 reveal-on-scroll">
+                    <button
+                        class="filter-btn active bg-muted-gold text-rich-black px-8 py-3 font-semibold hover:bg-muted-gold hover:text-rich-black transition-all duration-300"
+                        data-filter="all">جميع المشاريع</button>
+                    <button
+                        class="filter-btn border border-white/10 text-off-white px-8 py-3 font-semibold hover:bg-muted-gold hover:text-rich-black transition-all duration-300"
+                        data-filter="govt">مشاريع حكومية</button>
+                    <button
+                        class="filter-btn border border-white/10 text-off-white px-8 py-3 font-semibold hover:bg-muted-gold hover:text-rich-black transition-all duration-300"
+                        data-filter="private">مشاريع خاصة</button>
+                </div>
+
+                <!-- Swiper Slider -->
+                <div class="swiper projects-slider reveal-on-scroll">
+                    <div class="swiper-wrapper" id="projects-wrapper">
+                        <!-- Project items will be here -->
+                        <!-- Project 1: Tagamoa Apartment (Private) -->
+                        <div class="swiper-slide project-item" data-category="private">
+                            <div class="group">
+                                <div
+                                    class="aspect-video overflow-hidden mb-6 bg-rich-black border border-white/5 relative">
+                                    <img src="imgs/project_tagamoa.png" alt="شقة التجمع الخامس"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-rich-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                    </div>
+                                </div>
+                                <h3
+                                    class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                                    شقة التجمع الخامس</h3>
+                                <p class="text-off-white/60 text-sm font-light leading-relaxed mb-4 line-clamp-3">اختيار
+                                    الأثاث لا يعتمد فقط على الشكل الجمالي، بل على الراحة والوظيفة أيضًا. تعرّف على كيفية
+                                    تحقيق التوازن بين الأسلوب والعملية مع مراعاة المساحة والاحتياجات الشخصية.</p>
+                                <a href="#"
+                                    class="text-muted-gold text-sm font-medium hover:text-white transition-colors border-b border-muted-gold/30 pb-0.5">تفاصيل
+                                    المشروع</a>
+                            </div>
+                        </div>
+
+                        <!-- Project 2: Palm Hills Villa (Private) -->
+                        <div class="swiper-slide project-item" data-category="private">
+                            <div class="group">
+                                <div
+                                    class="aspect-video overflow-hidden mb-6 bg-rich-black border border-white/5 relative">
+                                    <img src="imgs/project_palm_hills.png" alt="فيلا بالم هيلز"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-rich-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                    </div>
+                                </div>
+                                <h3
+                                    class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                                    فيلا بالم هيلز</h3>
+                                <p class="text-off-white/60 text-sm font-light leading-relaxed mb-4 line-clamp-3">
+                                    الإضاءة هي العنصر السحري الذي يغير أجواء المكان. اكتشف أنواع الإضاءة المختلفة مثل
+                                    الإضاءة المحيطة والموجهة والزخرفية، وكيفية استخدامها لتحقيق جو مثالي في كل غرفة.</p>
+                                <a href="#"
+                                    class="text-muted-gold text-sm font-medium hover:text-white transition-colors border-b border-muted-gold/30 pb-0.5">تفاصيل
+                                    المشروع</a>
+                            </div>
+                        </div>
+
+                        <!-- Project 3: Fayrouz Compound Apartment (Private) -->
+                        <div class="swiper-slide project-item" data-category="private">
+                            <div class="group">
+                                <div
+                                    class="aspect-video overflow-hidden mb-6 bg-rich-black border border-white/5 relative">
+                                    <img src="imgs/project_fayrouz_apt.png" alt="شقة كومباوند الفيروز"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-rich-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                    </div>
+                                </div>
+                                <h3
+                                    class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                                    شقة كومباوند الفيروز</h3>
+                                <p class="text-off-white/60 text-sm font-light leading-relaxed mb-4 line-clamp-3">تصميم
+                                    راقٍ يجمع بين الفخامة والراحة، حيث تم تنفيذ المشروع بأسلوب يجمع بين الذوق العصري
+                                    والوظيفية العالية. تم اختيار الألوان الدافئة والخامات الفاخرة لتعزيز الإحساس بالراحة
+                                    والاتساع …</p>
+                                <a href="#"
+                                    class="text-muted-gold text-sm font-medium hover:text-white transition-colors border-b border-muted-gold/30 pb-0.5">تفاصيل
+                                    المشروع</a>
+                            </div>
+                        </div>
+
+                        <!-- Project 4: Gardenia Compound Apartment (Private) -->
+                        <div class="swiper-slide project-item" data-category="private">
+                            <div class="group">
+                                <div
+                                    class="aspect-video overflow-hidden mb-6 bg-rich-black border border-white/5 relative">
+                                    <img src="imgs/project_gardenia_apt.png" alt="شقة كومباوند جاردينيا"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-rich-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                    </div>
+                                </div>
+                                <h3
+                                    class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                                    شقة كومباوند جاردينيا</h3>
+                                <p class="text-off-white/60 text-sm font-light leading-relaxed mb-4 line-clamp-3">تصميم
+                                    راقٍ يجمع بين الفخامة والراحة، حيث تم تنفيذ المشروع بأسلوب يجمع بين الذوق العصري
+                                    والوظيفية العالية. تم اختيار الألوان الدافئة والخامات الفاخرة لتعزيز الإحساس بالراحة
+                                    والاتساع …</p>
+                                <a href="#"
+                                    class="text-muted-gold text-sm font-medium hover:text-white transition-colors border-b border-muted-gold/30 pb-0.5">تفاصيل
+                                    المشروع</a>
+                            </div>
+                        </div>
+
+                        <!-- Project 5: Fayrouz Tower (Government) -->
+                        <div class="swiper-slide project-item" data-category="govt">
+                            <div class="group">
+                                <div
+                                    class="aspect-video overflow-hidden mb-6 bg-rich-black border border-white/5 relative">
+                                    <img src="imgs/project_fayrouz_tower.png" alt="برج الفيروز"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-rich-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                    </div>
+                                </div>
+                                <h3
+                                    class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                                    برج الفيروز</h3>
+                                <p class="text-off-white/60 text-sm font-light leading-relaxed mb-4 line-clamp-3">اختيار
+                                    الأثاث لا يعتمد فقط على الشكل الجمالي، بل على الراحة والوظيفة أيضًا. تعرّف على كيفية
+                                    تحقيق التوازن بين الأسلوب والعملية مع مراعاة المساحة والاحتياجات الشخصية.</p>
+                                <a href="#"
+                                    class="text-muted-gold text-sm font-medium hover:text-white transition-colors border-b border-muted-gold/30 pb-0.5">تفاصيل
+                                    المشروع</a>
+                            </div>
+                        </div>
+
+                        <!-- Project 6: Orya City Villa (Private) -->
+                        <div class="swiper-slide project-item" data-category="private">
+                            <div class="group">
+                                <div
+                                    class="aspect-video overflow-hidden mb-6 bg-rich-black border border-white/5 relative">
+                                    <img src="imgs/project_orya_villa.png" alt="فيلا كومباوند اوريا سيتي"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-rich-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                    </div>
+                                </div>
+                                <h3
+                                    class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                                    فيلا كومباوند اوريا سيتي</h3>
+                                <p class="text-off-white/60 text-sm font-light leading-relaxed mb-4 line-clamp-3">
+                                    الإضاءة هي العنصر السحري الذي يغير أجواء المكان. اكتشف أنواع الإضاءة المختلفة مثل
+                                    الإضاءة المحيطة والموجهة والزخرفية، وكيفية استخدامها لتحقيق جو مثالي في كل غرفة.</p>
+                                <a href="#"
+                                    class="text-muted-gold text-sm font-medium hover:text-white transition-colors border-b border-muted-gold/30 pb-0.5">تفاصيل
+                                    المشروع</a>
+                            </div>
+                        </div>
+
+                        <!-- Project 7: Orya City Villa 2 (Private) -->
+                        <div class="swiper-slide project-item" data-category="private">
+                            <div class="group">
+                                <div
+                                    class="aspect-video overflow-hidden mb-6 bg-rich-black border border-white/5 relative">
+                                    <img src="imgs/uve-sanchez-9DRX_cW48RQ-unsplash.jpg"
+                                        alt="فيلا كومباوند اوريا سيتي 2"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-rich-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                    </div>
+                                </div>
+                                <h3
+                                    class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                                    فيلا كومباوند اوريا سيتي 2</h3>
+                                <p class="text-off-white/60 text-sm font-light leading-relaxed mb-4 line-clamp-3">
+                                    الإضاءة هي العنصر السحري الذي يغير أجواء المكان. اكتشف أنواع الإضاءة المختلفة مثل
+                                    الإضاءة المحيطة والموجهة والزخرفية، وكيفية استخدامها لتحقيق جو مثالي في كل غرفة.</p>
+                                <a href="#"
+                                    class="text-muted-gold text-sm font-medium hover:text-white transition-colors border-b border-muted-gold/30 pb-0.5">تفاصيل
+                                    المشروع</a>
+                            </div>
+                        </div>
+
+                        <!-- Project 8: Gardenia Compound Apartment 2 (Private) -->
+                        <div class="swiper-slide project-item" data-category="private">
+                            <div class="group">
+                                <div
+                                    class="aspect-video overflow-hidden mb-6 bg-rich-black border border-white/5 relative">
+                                    <img src="imgs/ahmed-ezzat-7Xmf7zix9K8-unsplash.jpg" alt="شقة كومباوند جاردينيا 2"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-rich-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                    </div>
+                                </div>
+                                <h3
+                                    class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                                    شقة كومباوند جاردينيا 2</h3>
+                                <p class="text-off-white/60 text-sm font-light leading-relaxed mb-4 line-clamp-3">تصميم
+                                    راقٍ يجمع بين الفخامة والراحة، حيث تم تنفيذ المشروع بأسلوب يجمع بين الذوق العصري
+                                    والوظيفية العالية. تم اختيار الألوان الدافئة والخامات الفاخرة لتعزيز الإحساس بالراحة
+                                    والاتساع …</p>
+                                <a href="#"
+                                    class="text-muted-gold text-sm font-medium hover:text-white transition-colors border-b border-muted-gold/30 pb-0.5">تفاصيل
+                                    المشروع</a>
+                            </div>
+                        </div>
+
+                        <!-- Project 9: Fayrouz Tower 2 (Government) -->
+                        <div class="swiper-slide project-item" data-category="govt">
+                            <div class="group">
+                                <div
+                                    class="aspect-video overflow-hidden mb-6 bg-rich-black border border-white/5 relative">
+                                    <img src="imgs/alex-wong-l5Tzv1alcps-unsplash.jpg" alt="برج الفيروز 2"
+                                        class="w-full h-full object-cover group-hover:scale-110 transition duration-1000">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-rich-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                    </div>
+                                </div>
+                                <h3
+                                    class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                                    برج الفيروز 2</h3>
+                                <p class="text-off-white/60 text-sm font-light leading-relaxed mb-4 line-clamp-3">اختيار
+                                    الأثاث لا يعتمد فقط على الشكل الجمالي، بل على الراحة والوظيفة أيضًا. تعرّف على كيفية
+                                    تحقيق التوازن بين الأسلوب والعملية مع مراعاة المساحة والاحتياجات الشخصية.</p>
+                                <a href="#"
+                                    class="text-muted-gold text-sm font-medium hover:text-white transition-colors border-b border-muted-gold/30 pb-0.5">تفاصيل
+                                    المشروع</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Navigation Buttons -->
+                    <div class="flex justify-center gap-4 mt-12">
+                        <div
+                            class="swiper-button-prev-custom text-muted-gold border border-muted-gold/30 w-12 h-12 flex items-center justify-center hover:bg-muted-gold hover:text-rich-black transition-all cursor-pointer">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M9 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                        <div
+                            class="swiper-button-next-custom text-muted-gold border border-muted-gold/30 w-12 h-12 flex items-center justify-center hover:bg-muted-gold hover:text-rich-black transition-all cursor-pointer">
+                            <svg class="w-6 h-6 transform rotate-180" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M9 5l7 7-7 7" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog -->
+        <section id="blog" class="py-24 bg-rich-black border-t border-white/5">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal-on-scroll">
+                    <div>
+                        <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-2">المدونة</h2>
+                        <p class="text-off-white/70 font-light">رؤى وإلهام لنجاحك</p>
+                    </div>
+                    <a href="#blog"
+                        class="text-muted-gold hover:text-white transition-colors mt-4 md:mt-0 pb-1 border-b border-muted-gold/50">
+                        شاهد الجميع
+                    </a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <article class="group reveal-on-scroll">
+                        <div class="aspect-[4/3] overflow-hidden mb-6 bg-[#0A0C0D] border border-white/5">
+                            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop"
+                                alt="كيفية اختيار الأثاث"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        </div>
+                        <span class="text-muted-gold text-xs tracking-wider block mb-2">مارس 17, 2025</span>
+                        <h3
+                            class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                            كيفية اختيار الأثاث المناسب لمساحتك</h3>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed line-clamp-3">يُعد اختيار الأثاث
+                            المناسب خطوة أساسية في تصميم أي مساحة، سواء كانت منزلية أو مكتبية أو تجارية. فالأثاث لا
+                            يقتصر دوره على توفير الوظيفة العملية فحسب، بل يساهم أيضًا في تحسين الجمالية العامة وخلق بيئة
+                            مريحة وعملية.</p>
+                        <a href="#"
+                            class="inline-block text-muted-gold text-sm font-semibold mt-4 hover:text-white transition-colors">اقرأ
+                            المزيد</a>
+                    </article>
+                    <article class="group reveal-on-scroll delay-100">
+                        <div class="aspect-[4/3] overflow-hidden mb-6 bg-[#0A0C0D] border border-white/5">
+                            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=2070&auto=format&fit=crop"
+                                alt="مواد البناء"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        </div>
+                        <span class="text-muted-gold text-xs tracking-wider block mb-2">مارس 20, 2025</span>
+                        <h3
+                            class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                            كيفية اختيار مواد البناء المناسبة لمشروعك</h3>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed line-clamp-3">يُعد اختيار المواد
+                            المناسبة خطوة أساسية لضمان متانة المشروع واستدامته. في هذا المقال نستعرض العوامل التي يجب
+                            مراعاتها عند اختيار مواد البناء.</p>
+                        <a href="#"
+                            class="inline-block text-muted-gold text-sm font-semibold mt-4 hover:text-white transition-colors">اقرأ
+                            المزيد</a>
+                    </article>
+                    <article class="group reveal-on-scroll delay-200">
+                        <div class="aspect-[4/3] overflow-hidden mb-6 bg-[#0A0C0D] border border-white/5">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=2058&auto=format&fit=crop"
+                                alt="الإضاءة في التصميم"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                        </div>
+                        <span class="text-muted-gold text-xs tracking-wider block mb-2">مارس 20, 2025</span>
+                        <h3
+                            class="font-heading text-xl text-pure-white mb-3 group-hover:text-muted-gold transition-colors">
+                            دور الإضاءة في التصميم الداخلي</h3>
+                        <p class="text-off-white/60 text-sm font-light leading-relaxed line-clamp-3">تلعب الإضاءة دورًا
+                            كبيرًا في إبراز جمال المساحة وإضفاء أجواء مناسبة. يمكن استخدام الإضاءة الطبيعية والاصطناعية
+                            بطريقة مدروسة.</p>
+                        <a href="#"
+                            class="inline-block text-muted-gold text-sm font-semibold mt-4 hover:text-white transition-colors">اقرأ
+                            المزيد</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-24 bg-[#0A0C0D] border-t border-white/5">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 reveal-on-scroll">
+                    <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-4">التقييمات</h2>
+                    <p class="text-off-white/70 font-light">شاهد ما يقوله عملاؤنا</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="glass-panel p-8 reveal-on-scroll">
+                        <p class="text-off-white/90 font-light leading-relaxed mb-6">خبرتهم واهتمامهم بالتفاصيل أحدثت
+                            فرقًا كبيرًا في مشروعنا. نحن راضون تمامًا عن النتيجة</p>
+                        <p class="text-muted-gold font-heading font-semibold">فاطمة عبد الحميد</p>
+                        <p class="text-off-white/50 text-sm">شركة حسان للتجارة و التوزيع</p>
+                    </div>
+                    <div class="glass-panel p-8 reveal-on-scroll delay-100">
+                        <p class="text-off-white/90 font-light leading-relaxed mb-6">تجربة رائعة بكل المقاييس! جودة
+                            العمل والاهتمام برضا العملاء لا مثيل لهما</p>
+                        <p class="text-muted-gold font-heading font-semibold">عبد الله ممدوح</p>
+                        <p class="text-off-white/50 text-sm">شركة حسان للتجارة و التوزيع</p>
+                    </div>
+                    <div class="glass-panel p-8 reveal-on-scroll delay-200">
+                        <p class="text-off-white/90 font-light leading-relaxed mb-6">من البداية إلى النهاية، كانت
+                            العملية سلسة تمامًا استمعوا إلى احتياجاتنا وقدموا الحل الأمثل</p>
+                        <p class="text-muted-gold font-heading font-semibold">علي عبد الرحمن</p>
+                        <p class="text-off-white/50 text-sm">شركة آفاق للتجارة</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-24 bg-rich-black border-t border-white/5">
+            <div class="container mx-auto px-6 text-center reveal-on-scroll">
+                <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-6">كل ما تحتاجه لتنفيذ مشروعك بأعلى
+                    جودة!</h2>
+                <p class="text-off-white/80 text-lg max-w-2xl mx-auto mb-10 font-light">
+                    نضع الأسس الصحيحة لمشروعك باستشارات هندسية متكاملة، ونحوّل المساحات إلى بيئات عملية وجذابة، مع توفير
+                    جميع المواد والمستلزمات لضمان التنفيذ بكفاءة عالية.
+                </p>
+                <a href="#contact"
+                    class="inline-block bg-muted-gold text-rich-black px-12 py-4 font-semibold hover:bg-white hover:text-rich-black transition-all duration-500">
+                    اطلب خدمتك
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="py-24 bg-[#0A0C0D] border-t border-white/5">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row gap-16">
+                    <div class="w-full lg:w-1/2 reveal-on-scroll">
+                        <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-6">تواصل معنا</h2>
+                        <p class="text-off-white/70 font-light mb-8">
+                            املأ النموذج أو تواصل معنا مباشرة لحجز استشارة هندسية أو لمعرفة المزيد عن خدماتنا.
+                        </p>
+                        <div class="space-y-6">
+                            <div>
+                                <span class="block text-muted-gold text-sm mb-1">العنوان</span>
+                                <p class="text-pure-white font-light">دمياط الجديدة - المنطقة المركزية - أعلى البنك
+                                    الأهلي الجديد فرع النهضة</p>
+                            </div>
+                            <div>
+                                <span class="block text-muted-gold text-sm mb-1">📞 هاتف / واتساب</span>
+                                <a href="tel:01501244420"
+                                    class="text-pure-white font-brand hover:text-muted-gold transition-colors">01501244420</a>
+                                <span class="text-off-white/50 mx-2">|</span>
+                                <a href="tel:01142557576"
+                                    class="text-pure-white font-brand hover:text-muted-gold transition-colors">01142557576</a>
+                            </div>
+                            <div>
+                                <span class="block text-muted-gold text-sm mb-1">📧 البريد الإلكتروني</span>
+                                <a href="mailto:info@czonegroup.com"
+                                    class="text-pure-white font-brand hover:text-muted-gold transition-colors">info@czonegroup.com</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 reveal-on-scroll delay-200">
+                        <form class="glass-panel p-8 space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="space-y-2">
+                                    <label class="text-xs text-off-white/50 block">الاسم الكامل</label>
+                                    <input type="text"
+                                        class="w-full p-4 text-white form-input rounded-sm bg-white/5 border border-white/10"
+                                        placeholder="">
+                                </div>
+                                <div class="space-y-2">
+                                    <label class="text-xs text-off-white/50 block">رقم الهاتف</label>
+                                    <input type="tel"
+                                        class="w-full p-4 text-white form-input rounded-sm text-right bg-white/5 border border-white/10"
+                                        dir="ltr" placeholder="">
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs text-off-white/50 block">البريد الإلكتروني</label>
+                                <input type="email"
+                                    class="w-full p-4 text-white form-input rounded-sm bg-white/5 border border-white/10"
+                                    placeholder="">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs text-off-white/50 block">الرسالة</label>
+                                <textarea
+                                    class="w-full p-4 text-white form-input rounded-sm bg-white/5 border border-white/10 min-h-[120px]"
+                                    placeholder=""></textarea>
+                            </div>
+                            <button type="button"
+                                class="w-full bg-muted-gold text-rich-black py-4 font-semibold text-lg hover:bg-warm-beige transition-all duration-500 rounded-sm">
+                                إرسال
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-16 border-t border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div class="lg:col-span-2">
+                    <img src="imgs/concept logo.png" alt="كونسبت زون" class="h-16 w-auto object-contain mb-6">
+                    <p class="text-off-white/60 text-sm leading-relaxed max-w-md mb-6">
+                        عندما تلتقي الرؤية بالدقة، نقدم حلولًا هندسية مبتكرة ومستدامة بأعلى معايير الجودة
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-off-white/50 hover:text-muted-gold transition-colors"
+                            aria-label="Instagram">Instagram</a>
+                        <a href="#" class="text-off-white/50 hover:text-muted-gold transition-colors"
+                            aria-label="Snapchat">Snapchat</a>
+                        <a href="#" class="text-off-white/50 hover:text-muted-gold transition-colors"
+                            aria-label="Facebook">Facebook</a>
+                        <a href="#" class="text-off-white/50 hover:text-muted-gold transition-colors"
+                            aria-label="Twitter">Twitter</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-muted-gold font-semibold mb-4">روابط مهمة</h4>
+                    <ul class="space-y-2 text-off-white/60 text-sm">
+                        <li><a href="#about" class="hover:text-white transition-colors">عن الشركة</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">خدماتنا</a></li>
+                        <li><a href="#projects" class="hover:text-white transition-colors">مشاريعنا</a></li>
+                        <li><a href="#blog" class="hover:text-white transition-colors">المدونة</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-muted-gold font-semibold mb-4">طرق التواصل</h4>
+                    <ul class="space-y-3 text-off-white/60 text-sm">
+                        <li>دمياط الجديدة - المنطقة المركزية - أعلى البنك الأهلي الجديد فرع النهضة</li>
+                        <li><a href="tel:01501244420" class="hover:text-muted-gold transition-colors">01501244420</a>
+                        </li>
+                        <li><a href="tel:01142557576" class="hover:text-muted-gold transition-colors">01142557576</a>
+                        </li>
+                        <li><a href="mailto:info@czonegroup.com"
+                                class="hover:text-muted-gold transition-colors">info@czonegroup.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-xs text-off-white/40 gap-4">
+                <p>جميع الحقوق محفوظة لـ موقع كونسبت زون © 2025</p>
+                <p class="font-brand">تصميم و تطوير مميز</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            let swiper;
+            const originalSlides = Array.from(document.querySelectorAll('.project-item'));
+            const wrapper = document.getElementById('projects-wrapper');
+
+            function initSwiper() {
+                if (swiper) swiper.destroy(true, true);
+
+                swiper = new Swiper('.projects-slider', {
+                    slidesPerView: 1,
+                    spaceBetween: 30,
+                    loop: true,
+                    speed: 1000,
+                    autoplay: {
+                        delay: 5000,
+                        disableOnInteraction: false,
+                    },
+                    navigation: {
+                        nextEl: '.swiper-button-next-custom',
+                        prevEl: '.swiper-button-prev-custom',
+                    },
+                    breakpoints: {
+                        640: { slidesPerView: 2 },
+                        1024: { slidesPerView: 3 }
+                    }
+                });
+            }
+
+            // Initial Init
+            initSwiper();
+
+            // Filter Functionality
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const filter = this.getAttribute('data-filter');
+
+                    // Update Active Button
+                    filterBtns.forEach(b => b.classList.remove('active', 'bg-muted-gold', 'text-rich-black'));
+                    filterBtns.forEach(b => b.classList.add('border', 'border-white/10', 'text-off-white'));
+
+                    this.classList.add('active', 'bg-muted-gold', 'text-rich-black');
+                    this.classList.remove('border', 'border-white/10', 'text-off-white');
+
+                    // Filter Slides
+                    wrapper.innerHTML = '';
+                    const filteredSlides = filter === 'all' ?
+                        originalSlides :
+                        originalSlides.filter(slide => slide.getAttribute('data-category') === filter);
+
+                    filteredSlides.forEach(slide => wrapper.appendChild(slide.cloneNode(true)));
+
+                    // Re-init Swiper
+                    initSwiper();
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

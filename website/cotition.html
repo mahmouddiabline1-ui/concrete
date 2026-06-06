@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض فني ومالي - Concept Zone | Falcons Marketing Agency</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF6B00;
+            /* Falcons Orange */
+            --secondary: #C5A059;
+            /* Engineering Gold */
+            --dark-bg: #030303;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --text-white: #ffffff;
+            --text-gray: #a0a0a0;
+            --gradient-1: linear-gradient(135deg, #FF6B00 0%, #FF8E3C 100%);
+            --gradient-gold: linear-gradient(135deg, #C5A059 0%, #E2C28D 100%);
+        }
+
+        * {
+            box-sizing: border-box;
+            transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-white);
+            margin: 0;
+            padding: 0;
+            line-height: 1.8;
+            overflow-x: hidden;
+            background-image:
+                radial-gradient(circle at 10% 20%, rgba(255, 107, 0, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(197, 160, 89, 0.05) 0%, transparent 40%);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- Custom Scrollbar --- */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #111;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 10px;
+        }
+
+        /* --- Header --- */
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+        }
+
+        header::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--gradient-1);
+            border-radius: 2px;
+        }
+
+        .brand-heading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .logo-text {
+            font-weight: 900;
+            font-size: 2rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .falcons-logo {
+            color: var(--primary);
+        }
+
+        .concept-logo {
+            color: var(--secondary);
+        }
+
+        .plus {
+            font-size: 1.5rem;
+            color: var(--text-gray);
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            margin: 20px 0;
+            background: linear-gradient(to right, #fff, #ccc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .meta-info {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 20px;
+            font-weight: 500;
+            color: var(--text-gray);
+        }
+
+        .meta-item span {
+            color: var(--secondary);
+            margin-left: 8px;
+        }
+
+        /* --- Section Styling --- */
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            margin: 0;
+            font-weight: 700;
+            position: relative;
+        }
+
+        .section-title .icon-box {
+            width: 50px;
+            height: 50px;
+            background: var(--card-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+
+        /* --- Cards --- */
+        .glass-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 40px;
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 5px;
+            height: 100%;
+            background: var(--gradient-1);
+        }
+
+        .highlight-text {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        /* --- Strategy Grid --- */
+        .strategy-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .strategy-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 30px;
+        }
+
+        .strategy-card h3 {
+            color: var(--secondary);
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+
+        /* --- Scope List --- */
+        .scope-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .scope-item {
+            margin-bottom: 30px;
+            padding-right: 20px;
+            border-right: 2px solid var(--glass-border);
+        }
+
+        .scope-item h4 {
+            color: #fff;
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .scope-item h4::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--primary);
+            border-radius: 50%;
+        }
+
+        .scope-detail {
+            color: var(--text-gray);
+            font-size: 1rem;
+        }
+
+        /* --- Financial Table --- */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 25px;
+        }
+
+        .price-box {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .price-box.featured {
+            border-color: var(--primary);
+            box-shadow: 0 10px 40px rgba(255, 107, 0, 0.1);
+            transform: scale(1.02);
+        }
+
+        .price-label {
+            font-size: 1.1rem;
+            color: var(--text-gray);
+            margin-bottom: 15px;
+        }
+
+        .price-value {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #fff;
+            margin: 10px 0;
+        }
+
+        .price-value span {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            margin-right: 10px;
+        }
+
+        .total-investment {
+            margin-top: 40px;
+            background: var(--gradient-1);
+            color: #000;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            font-weight: 900;
+            font-size: 1.8rem;
+        }
+
+        /* --- Timeline --- */
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline-step {
+            margin-bottom: 40px;
+            padding-right: 50px;
+            position: relative;
+        }
+
+        .timeline-step::after {
+            content: '';
+            position: absolute;
+            right: 15px;
+            top: 0;
+            width: 2px;
+            height: 100%;
+            background: var(--glass-border);
+        }
+
+        .timeline-step:last-child::after {
+            display: none;
+        }
+
+        .step-number {
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: 32px;
+            height: 32px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            color: #000;
+            z-index: 1;
+        }
+
+        /* --- Footer & Signature --- */
+        .signature-area {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 80px;
+            padding: 40px;
+            border: 1px dashed var(--glass-border);
+            border-radius: 20px;
+        }
+
+        .btn-start {
+            display: block;
+            width: 100%;
+            padding: 25px;
+            text-align: center;
+            background: var(--gradient-gold);
+            color: #000;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 1.4rem;
+            border-radius: 15px;
+            margin-top: 40px;
+            box-shadow: 0 5px 20px rgba(197, 160, 89, 0.3);
+        }
+
+        .btn-start:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(197, 160, 89, 0.5);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .strategy-grid,
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .meta-info {
+                flex-direction: column;
+                gap: 10px;
+                align-items: center;
+            }
+
+            .signature-area {
+                flex-direction: column;
+                gap: 40px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <div class="brand-heading">
+                <div class="logo-text falcons-logo">FALCONS</div>
+                <div class="plus">×</div>
+                <div class="logo-text concept-logo">Concept Zone</div>
+            </div>
+            <h1>خطة النمو الرقمي والاستحواذ السوقي</h1>
+            <div class="meta-info">
+                <div class="meta-item"><span>التاريخ:</span> 31 يناير 2026</div>
+                <div class="meta-item"><span>النوع:</span> عرض فني ومالي</div>
+            </div>
+        </header>
+
+        <!-- Section 1: Introduction -->
+        <section id="executive-summary">
+            <div class="section-title">
+                <div class="icon-box">✦</div>
+                <h2>المقدمة والرؤية (Executive Summary)</h2>
+            </div>
+            <div class="glass-card">
+                <p>سوق المقاولات والتشطيبات في مصر لا يعتمد على "الإبهار" فقط، بل يعتمد في المقام الأول على
+                    <strong>"الثقة"</strong>. العميل الذي يبحث عن تشطيب شقته أو استخراج رخصة بناء لأرضه يبحث عن كيان
+                    هندسي يجمع بين (الذوق الرفيع) و(القوة القانونية والهندسية).
+                </p>
+                <p><span class="highlight-text">رؤية فالكونس:</span> نحن لا نبيع "منشورات"، نحن نبني لـ Concept Zone
+                    سمعة رقمية (Digital Reputation) تجعلكم الخيار الأول للملاك والمستثمرين. هدفنا تحويل منصاتكم من مجرد
+                    صفحات عرض إلى أداة بيع قوية تجذب عملاء جاهزين للتعاقد (Qualified Leads) من ذوي الملاءة المالية
+                    المرتفعة.</p>
+            </div>
+        </section>
+
+        <!-- Section 2: Strategy -->
+        <section id="strategy">
+            <div class="section-title">
+                <div class="icon-box">⚙</div>
+                <h2>استراتيجية العمل (Our Strategy)</h2>
+            </div>
+            <div class="strategy-grid">
+                <div class="strategy-card">
+                    <h3>المسار الأول: التشطيبات</h3>
+                    <p><strong>التخاطب العاطفي والبصري:</strong> إبهار العميل بجودة التنفيذ واللمسات الفنية. التركيز على
+                        محتوى "قبل وبعد"، وفيديوهات تشرح الخامات المستخدمة.</p>
+                </div>
+                <div class="strategy-card">
+                    <h3>المسار الثاني: التراخيص والإشراف</h3>
+                    <p><strong>التخاطب العقلاني والهندسي:</strong> إظهار الخبرة القانونية وبناء الثقة عبر محتوى تعليمي
+                        يجيب على مخاوف العملاء (التصالح، اشتراطات البناء).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Scope of Work -->
+        <section id="scope">
+            <div class="section-title">
+                <div class="icon-box">✓</div>
+                <h2>نطاق العمل والتنفيذ (Scope of Work)</h2>
+            </div>
+            <div class="glass-card">
+                <p>توفر شركة فالكونس فريق عمل متكامل (Account Manager, Media Buyer, Content Creator, Video Editor)
+                    لتنفيذ الآتي:</p>
+
+                <div class="scope-list">
+                    <div class="scope-item">
+                        <h4>أولاً: صناعة المحتوى والهوية البصرية</h4>
+                        <div class="scope-detail">
+                            • 12 تصميم جرافيك احترافي + 4 فيديوهات (Reels/Motion) شهرياً.<br>
+                            • كتابة محتوى إعلاني (Copywriting) دقيق يمس احتياجات العميل (استغلال المساحات، الأمان
+                            القانوني).
+                        </div>
+                    </div>
+                    <div class="scope-item">
+                        <h4>ثانياً: إدارة الحملات الإعلانية (Media Buying)</h4>
+                        <div class="scope-detail">
+                            • إطلاق حملات تجميع بيانات (Lead Generation) للحصول على أرقام هواتف عملاء مهتمين فعلياً.<br>
+                            • إعادة استهداف (Retargeting) واختبارات A/B Testing لتقليل تكلفة العميل.
+                        </div>
+                    </div>
+                    <div class="scope-item">
+                        <h4>ثالثاً: التقارير والتطوير</h4>
+                        <div class="scope-detail">
+                            • تقرير شهري مفصل يوضح (عدد العملاء، تكلفة كل عميل، معدل الوصول).<br>
+                            • اجتماع دوري لمناقشة جودة الـ Leads وتحسين الاستهداف.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Financial -->
+        <section id="financial">
+            <div class="section-title">
+                <div class="icon-box">💰</div>
+                <h2>العرض المالي (Financial Proposal)</h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="price-box featured">
+                    <div class="price-label">أتعاب الوكالة (Agency Fees)</div>
+                    <div class="price-value">15,000 <span>ج.م / شهرياً</span></div>
+                    <p style="font-size: 0.9rem; color: var(--text-gray);">تشمل الإدارة، التخطيط، التصميمات، المونتاج،
+                        وإدارة الإعلانات.</p>
+                </div>
+                <div class="price-box">
+                    <div class="price-label">ميزانية الإعلانات (Ad Budget)</div>
+                    <div class="price-value">10,000 <span>ج.م / شهرياً</span></div>
+                    <p style="font-size: 0.9rem; color: var(--text-gray);">تُدفع بالكامل للمنصات (Facebook, Instagram,
+                        Google).</p>
+                </div>
+            </div>
+            <div class="total-investment">
+                إجمالي الاستثمار الشهري المتوقع: 25,000 ج.م
+            </div>
+        </section>
+
+        <!-- Section 5: Timeline -->
+        <section id="timeline">
+            <div class="section-title">
+                <div class="icon-box">⌛</div>
+                <h2>الجدول الزمني (Timeline)</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-step">
+                    <div class="step-number">1</div>
+                    <h4>الأسبوع الأول: التأسيس والإنتاج</h4>
+                    <p class="scope-detail">استلام البيانات، تحليل المنافسين، تجهيز القوالب، كتابة خطة المحتوى، والبدء
+                        في التصميم والمونتاج.</p>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-number">2</div>
+                    <h4>الأسبوع الثاني والثالث: الإطلاق والتنفيذ</h4>
+                    <p class="scope-detail">بدء النشر المكثف وإطلاق الحملات الإعلانية الممولة مع مراقبة الأداء الأولية.
+                    </p>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-number">3</div>
+                    <h4>الأسبوع الرابع: التحليل والتحسين</h4>
+                    <p class="scope-detail">مراجعة تقارير النتائج، تحسين أداء الحملات لضمان أفضل عائد، وتقديم توصيات
+                        الشهر التالي.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Terms -->
+        <section id="terms">
+            <div class="section-title">
+                <div class="icon-box">📝</div>
+                <h2>ملاحظات وشروط عامة</h2>
+            </div>
+            <div class="glass-card" style="font-size: 0.95rem;">
+                <p>1. <strong>الرد على العملاء:</strong> تتولى Concept Zone مسؤولية إغلاق المبيعات (Closing).</p>
+                <p>2. <strong>التعاقد:</strong> مدة العقد المقترحة 3 أشهر كحد أدنى لضمان نتائج تراكمية.</p>
+            </div>
+        </section>
+
+        <!-- Bottom -->
+        <p style="text-align: center; margin-top: 40px; color: var(--text-gray);">نحن جاهزون لبدء رحلة نجاح جديدة مع
+            Concept Zone</p>
+
+        <div class="signature-area">
+            <div>
+                <p>عن شركة: Falcons Marketing</p>
+                <p style="margin-top: 40px;">التوقيع: ...........................</p>
+            </div>
+            <div>
+                <p>عن شركة: Concept Zone</p>
+                <p style="margin-top: 40px;">التوقيع: ...........................</p>
+            </div>
+        </div>
+
+        <a href="https://wa.me/201063202074" class="btn-start">الموافقة والبدء في التنفيذ</a>
+
+        <footer style="text-align: center; padding: 60px 0; color: #444; font-size: 0.8rem;">
+            &copy; 2026 Falcons Marketing Agency. All Rights Reserved.
+        </footer>
+    </div>
+
+</body>
+
+</html>

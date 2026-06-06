@@ -1,0 +1,117 @@
+/* Custom Utilities */
+body {
+    background-color: #0F1112;
+    color: #E5E5E5;
+    overflow-x: hidden;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0F1112;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #C69C6D;
+}
+
+/* Animation Classes */
+.reveal-on-scroll {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1.4s cubic-bezier(0.4, 0, 0.2, 1), transform 1.4s cubic-bezier(0.4, 0, 0.2, 1);
+    will-change: opacity, transform;
+}
+
+.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered delays for grids */
+.delay-100 {
+    transition-delay: 100ms;
+}
+
+.delay-200 {
+    transition-delay: 200ms;
+}
+
+.delay-300 {
+    transition-delay: 300ms;
+}
+
+.delay-400 {
+    transition-delay: 400ms;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+    background: rgba(15, 17, 18, 0.65);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Image Hover Zoom */
+.img-zoom-container {
+    overflow: hidden;
+}
+
+.img-zoom-target {
+    transition: transform 1.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.img-zoom-container:hover .img-zoom-target {
+    transform: scale(1.06);
+}
+
+/* Timeline Line */
+.timeline-line::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 50%;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, #C69C6D, transparent);
+    opacity: 0.3;
+}
+
+@media (max-width: 768px) {
+    .timeline-line::before {
+        right: 0;
+    }
+}
+
+/* Form Inputs */
+.form-input {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.5s ease;
+}
+
+.form-input:focus {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: #C69C6D;
+    outline: none;
+    box-shadow: 0 0 15px rgba(198, 156, 109, 0.1);
+}
+
+/* Hover override for muted-gold text */
+.hover\:text-muted-gold:hover {
+    --tw-text-opacity: 1;
+    color: rgb(0 0 0);
+}
+
+.text-shadow-premium {
+    text-shadow: 1px 1px 2px white;
+}

@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concrete Development | التطوير العقاري الفاخر</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600&family=Cinzel:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config for Custom Colors -->
+    <script src="js/tailwind.config.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="font-body antialiased selection:bg-muted-gold selection:text-rich-black">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-500 bg-rich-black/90 backdrop-blur-sm border-b border-white/5 py-6"
+        id="navbar">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <!-- Brand Name (English) -->
+            <a href="#"
+                class="font-brand text-xl md:text-2xl text-pure-white tracking-widest uppercase hover:text-muted-gold transition-colors duration-500">
+                CRD
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-white focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+
+            <!-- Desktop Links (Arabic) -->
+            <div class="hidden md:flex gap-x-12 lg:gap-x-16 text-sm font-light tracking-wide items-center">
+                <a href="#"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">الرئيسية</a>
+                <a href="#about"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">من
+                    نحن</a>
+                <a href="#approach"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">النهج
+                    والتنفيذ</a>
+                <a href="#projects"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">المشاريع</a>
+                <a href="#invest"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">الاستثمار</a>
+                <a href="#updates"
+                    class="text-off-white hover:text-muted-gold transition-colors duration-300 whitespace-nowrap">المركز
+                    الإعلامي</a>
+                <a href="#contact"
+                    class="px-6 py-2 border border-muted-gold text-muted-gold hover:bg-muted-gold hover:text-rich-black transition-all duration-500 whitespace-nowrap">تواصل
+                    معنا</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative w-full h-screen flex items-center justify-center overflow-hidden">
+        <!-- Animated Background -->
+        <div class="absolute inset-0 w-full h-full overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?q=80&w=2070&auto=format&fit=crop"
+                alt="Concrete Architecture"
+                class="w-full h-full object-cover opacity-70 animate-kenburns origin-center">
+            <!-- Stronger Gradient for readability without blur box -->
+            <div class="absolute inset-0 bg-gradient-to-b from-rich-black/60 via-rich-black/30 to-rich-black"></div>
+        </div>
+
+        <!-- Content (No Blur/Glass Panel) -->
+        <div class="relative z-10 max-w-4xl mx-6 p-10 md:p-16 text-center reveal-on-scroll">
+            <h2
+                class="block w-fit mx-auto glass-panel px-4 py-2 rounded-md text-muted-gold text-sm md:text-base tracking-[0.2em] mb-6 uppercase font-body font-semibold">
+                CRD
+            </h2>
+            <h1
+                class="block w-fit mx-auto glass-panel px-8 py-4 rounded-xl font-heading text-4xl md:text-6xl lg:text-7xl text-pure-white leading-tight mb-8 drop-shadow-2xl">
+                الحياة تبدأ من الأساس
+            </h1>
+            <p
+                class="glass-panel p-6 rounded-lg font-body text-off-white/90 text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto mb-10 drop-shadow-md">
+                في <span class="font-brand text-muted-gold mx-1">Concrete Development</span>، نحن لا نبني مجرد مساحات،
+                بل نؤسس لعوائد استثمارية مستدامة من خلال تصميم معماري يتحدى الزمن.
+            </p>
+
+            <a href="#projects"
+                class="inline-block bg-muted-gold text-rich-black px-10 py-4 font-semibold hover:bg-white hover:text-rich-black transition-all duration-500 ease-out">
+                اكتشف الرؤية
+            </a>
+        </div>
+    </header>
+
+    <!-- Leadership Message (New) -->
+    <section id="about" class="py-24 bg-rich-black relative border-b border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                <div class="w-full md:w-1/3 reveal-on-scroll">
+                    <div class="relative aspect-[3/4] border border-white/5">
+                        <img src="imgs/alex-wong-l5Tzv1alcps-unsplash.jpg" alt="Chairman"
+                            class="w-full h-full object-cover opacity-80 grayscale-[30%]">
+                        <div class="absolute inset-0 bg-gradient-to-t from-rich-black via-transparent to-transparent">
+                        </div>
+                        <div class="absolute bottom-6 right-6">
+                            <!-- <h3 class="text-white font-heading text-xl">م. خالد العمري</h3>
+                            <p class="text-muted-gold text-sm">رئيس مجلس الإدارة</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-2/3 reveal-on-scroll">
+                    <div class="glass-panel p-10 md:p-16 relative">
+                        <svg class="absolute top-10 right-10 w-12 h-12 text-muted-gold/20" fill="currentColor"
+                            viewBox="0 0 24 24">
+                            <path
+                                d="M14.017 21L14.017 18C14.017 16.8954 13.1216 16 12.017 16H9C9.00001 15 9.00001 14 9.00001 13C9.00001 10 11.017 8.00002 14.017 8.00002V2.00002C7.01699 2.00002 3.00001 7.00002 3.00001 13V18C3.00001 19.6569 4.34316 21 6.00001 21H14.017ZM21.017 21L21.017 18C21.017 16.8954 20.1216 16 19.017 16H16C16 15 16 14 16 13C16 10 18.017 8.00002 21.017 8.00002V2.00002C14.017 2.00002 10.0001 7.00002 10.0001 13V18C10.0001 19.6569 11.3432 21 13.0001 21H21.017Z" />
+                        </svg>
+                        <h2 class="font-heading text-3xl text-pure-white mb-8">رؤية تتجاوز الحاضر</h2>
+                        <p class="text-off-white/80 font-heading text-xl leading-loose mb-6">
+                            "في عالم يتسارع فيه العمران، نختار التمهل لنبني ما يبقى. رؤيتنا في كونكريت ليست مجرد تشييد
+                            مبانٍ، بل خلق بيئات حضرية تحترم إنسانية الساكن وتضمن استدامة الاستثمار."
+                        </p>
+                        <p class="text-off-white/60 font-light leading-relaxed">
+                            نلتزم بتقديم معايير معمارية تعيد تعريف الفخامة من خلال البساطة، والدقة، والخلود. هذا هو
+                            وعدنا لشركائنا وعملائنا.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developments Approach (New) -->
+    <section id="approach" class="py-24 bg-rich-black relative">
+        <div class="container mx-auto px-6">
+            <!-- Part 1: Methodology -->
+            <div class="flex flex-col md:flex-row items-center gap-12 mb-24 reveal-on-scroll">
+                <div class="w-full md:w-1/2 order-2 md:order-1 text-right pl-0 md:pl-12">
+                    <span class="text-muted-gold text-sm tracking-wider block mb-4 font-semibold uppercase">منهجية
+                        العمل</span>
+                    <h2 class="font-heading text-4xl text-pure-white mb-6">التخطيط لخمسين عاماً</h2>
+                    <p class="text-off-white/70 text-lg leading-loose font-light mb-6">
+                        نبدأ كل مشروع بدراسة شاملة للأثر البيئي والحضري. لا نضع حجراً واحداً قبل أن نضمن تكامله مع محيطه
+                        واستدامته لعقود قادمة.
+                    </p>
+                    <ul class="space-y-4 text-off-white/80 font-light">
+                        <li class="flex items-center gap-4">
+                            <span class="w-2 h-2 bg-muted-gold rounded-full"></span>
+                            دراسات جدوى معمارية واستثمارية دقيقة
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="w-2 h-2 bg-muted-gold rounded-full"></span>
+                            تكامل مع البنية التحتية الذكية
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="w-2 h-2 bg-muted-gold rounded-full"></span>
+                            تصاميم مرنة قابلة للتكيف
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-1/2 order-1 md:order-2">
+                    <div class="img-zoom-container h-[500px] w-full relative">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2089&auto=format&fit=crop"
+                            alt="Construction Planning" class="img-zoom-target w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-rich-black/20"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part 2: Construction Quality & Materials (New) -->
+            <div class="flex flex-col md:flex-row items-center gap-12 reveal-on-scroll">
+                <div class="w-full md:w-1/2">
+                    <div class="grid grid-cols-2 gap-4 h-[500px]">
+                        <img src="imgs/uve-sanchez-9DRX_cW48RQ-unsplash.jpg" alt="Concrete Texture"
+                            class="w-full h-full object-cover opacity-80 hover:opacity-100 transition duration-700">
+                        <img src="imgs/uve-sanchez-9DRX_cW48RQ-unsplash.jpg" alt="Steel and Glass"
+                            class="w-full h-full object-cover opacity-80 hover:opacity-100 transition duration-700 mt-12">
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 text-right pr-0 md:pr-12">
+                    <span class="text-muted-gold text-sm tracking-wider block mb-4 font-semibold uppercase">الجودة
+                        والمواد</span>
+                    <h2 class="font-heading text-4xl text-pure-white mb-6">أصالة المواد الخام</h2>
+                    <p class="text-off-white/70 text-lg leading-loose font-light mb-8">
+                        الجمال الحقيقي ينبع من صدق المواد. نستخدم الخرسانة الظاهرة، والصلب المعالج، والزجاج المزدوج عالي
+                        الكفاءة، لضمان متانة المبنى وتقليل تكاليف الصيانة على المدى الطويل.
+                    </p>
+                    <div class="flex gap-8 border-t border-white/10 pt-8">
+                        <div>
+                            <span class="block text-2xl text-pure-white font-heading mb-1">C50</span>
+                            <span class="text-xs text-muted-gold uppercase tracking-wide">درجة الخرسانة</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl text-pure-white font-heading mb-1">E-Glass</span>
+                            <span class="text-xs text-muted-gold uppercase tracking-wide">عزل حراري</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl text-pure-white font-heading mb-1">ISO</span>
+                            <span class="text-xs text-muted-gold uppercase tracking-wide">معايير عالمية</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Works Slider (New - Replaces Philosophy) -->
+    <section id="works-gallery" class="py-24 bg-[#0A0C0D] relative overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal-on-scroll">
+                <div class="mb-6 md:mb-0">
+                    <span class="text-muted-gold text-sm tracking-wider block mb-2 font-semibold">معرض الأعمال</span>
+                    <h2 class="font-heading text-4xl text-pure-white">تفاصيل تروي القصة</h2>
+                </div>
+                <!-- Controls -->
+                <div class="flex gap-4">
+                    <button onclick="moveSlider(1)"
+                        class="w-14 h-14 border border-white/10 hover:border-muted-gold hover:bg-muted-gold hover:text-rich-black transition-all duration-300 flex items-center justify-center text-white group"
+                        aria-label="Next">
+                        <svg class="w-6 h-6 transform rotate-180 group-hover:-translate-x-1 transition-transform"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7">
+                            </path>
+                        </svg>
+                    </button>
+                    <button onclick="moveSlider(-1)"
+                        class="w-14 h-14 border border-white/10 hover:border-muted-gold hover:bg-muted-gold hover:text-rich-black transition-all duration-300 flex items-center justify-center text-white group"
+                        aria-label="Previous">
+                        <svg class="w-6 h-6 transform rotate-180 group-hover:translate-x-1 transition-transform"
+                            fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Slider Container -->
+            <div class="reveal-on-scroll overflow-hidden">
+                <div id="sliderTrack"
+                    class="flex gap-6 transition-transform duration-1000 ease-in-out cursor-grab active:cursor-grabbing">
+
+                    <!-- Slide 1 -->
+                    <div class="min-w-[85%] md:min-w-[45%] relative group h-[500px]">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2053&auto=format&fit=crop"
+                            class="w-full h-full object-cover grayscale-[30%] group-hover:grayscale-0 transition-all duration-700">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-rich-black/90 via-transparent to-transparent opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div class="absolute bottom-8 right-8">
+                            <span class="text-muted-gold text-xs tracking-widest uppercase mb-1 block">التصاميم
+                                الداخلية</span>
+                            <h3 class="text-white font-heading text-2xl">رحابة المساحات</h3>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="min-w-[85%] md:min-w-[45%] relative group h-[500px]">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop"
+                            class="w-full h-full object-cover grayscale-[30%] group-hover:grayscale-0 transition-all duration-700">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-rich-black/90 via-transparent to-transparent opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div class="absolute bottom-8 right-8">
+                            <span class="text-muted-gold text-xs tracking-widest uppercase mb-1 block">الواجهات</span>
+                            <h3 class="text-white font-heading text-2xl">طابع حديث</h3>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="min-w-[85%] md:min-w-[45%] relative group h-[500px]">
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=2070&auto=format&fit=crop"
+                            class="w-full h-full object-cover grayscale-[30%] group-hover:grayscale-0 transition-all duration-700">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-rich-black/90 via-transparent to-transparent opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div class="absolute bottom-8 right-8">
+                            <span class="text-muted-gold text-xs tracking-widest uppercase mb-1 block">لاندسكيب</span>
+                            <h3 class="text-white font-heading text-2xl">تناغم الطبيعة</h3>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="min-w-[85%] md:min-w-[45%] relative group h-[500px]">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1974&auto=format&fit=crop"
+                            class="w-full h-full object-cover grayscale-[30%] group-hover:grayscale-0 transition-all duration-700">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-rich-black/90 via-transparent to-transparent opacity-100 transition-opacity duration-500">
+                        </div>
+                        <div class="absolute bottom-8 right-8">
+                            <span class="text-muted-gold text-xs tracking-widest uppercase mb-1 block">التفاصيل</span>
+                            <h3 class="text-white font-heading text-2xl">دقة التنفيذ</h3>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Existing Featured Projects -->
+    <section id="projects" class="py-24 bg-rich-black border-t border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal-on-scroll">
+                <div>
+                    <span class="text-muted-gold text-sm tracking-wider block mb-2 font-semibold">أحدث الأعمال</span>
+                    <h2 class="font-heading text-4xl text-pure-white">مشاريع أيقونية</h2>
+                </div>
+                <a href="#"
+                    class="hidden md:block text-warm-beige hover:text-white transition-colors duration-300 mt-4 md:mt-0 pb-1 border-b border-warm-beige/30 hover:border-white">
+                    عرض جميع المشاريع
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-20">
+                <div class="group cursor-pointer reveal-on-scroll">
+                    <div class="img-zoom-container overflow-hidden aspect-video mb-8 relative">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop"
+                            alt="The Onyx Tower" class="img-zoom-target w-full h-full object-cover">
+                    </div>
+                    <div class="border-r-2 border-muted-gold pr-6 transition-all duration-500 group-hover:border-white">
+                        <h3
+                            class="font-heading text-2xl md:text-3xl text-pure-white mb-2 group-hover:text-muted-gold transition-colors">
+                            برج أونيكس</h3>
+                        <p class="text-warm-beige text-sm mb-1 font-light">حي المال والأعمال</p>
+                        <p class="text-off-white/50 text-xs">سكني فاخر • مساحات ذكية</p>
+                    </div>
+                </div>
+                <div class="group cursor-pointer reveal-on-scroll md:mt-24">
+                    <div class="img-zoom-container overflow-hidden aspect-video mb-8 relative">
+                        <img src="imgs/zac-wolff-uuwA21vmI3o-unsplash.jpg" alt="Silence Compound"
+                            class="img-zoom-target w-full h-full object-cover">
+                    </div>
+                    <div class="border-r-2 border-muted-gold pr-6 transition-all duration-500 group-hover:border-white">
+                        <h3
+                            class="font-heading text-2xl md:text-3xl text-pure-white mb-2 group-hover:text-muted-gold transition-colors">
+                            مجمع سايلنس</h3>
+                        <p class="text-warm-beige text-sm mb-1 font-light">القاهرة الجديدة</p>
+                        <p class="text-off-white/50 text-xs">فيلات مستقلة • خصوصية مطلقة</p>
+                    </div>
+                </div>
+                <div class="group cursor-pointer reveal-on-scroll">
+                    <div class="img-zoom-container overflow-hidden aspect-video mb-8 relative">
+                        <img src="https://images.unsplash.com/photo-1464938050520-ef2270bb8ce8?q=80&w=2074&auto=format&fit=crop"
+                            alt="Horizon Heights" class="img-zoom-target w-full h-full object-cover">
+                    </div>
+                    <div class="border-r-2 border-muted-gold pr-6 transition-all duration-500 group-hover:border-white">
+                        <h3
+                            class="font-heading text-2xl md:text-3xl text-pure-white mb-2 group-hover:text-muted-gold transition-colors">
+                            هورايزون هايتس</h3>
+                        <p class="text-warm-beige text-sm mb-1 font-light">الساحل الشمالي</p>
+                        <p class="text-off-white/50 text-xs">إطلالة بحرية • تصميم بانورامي</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center md:hidden">
+                <a href="#" class="text-warm-beige pb-1 border-b border-warm-beige/30">عرض جميع المشاريع</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Numbers (Existing) -->
+    <section class="py-20 bg-[#0A0C0D]">
+        <div class="container mx-auto px-6">
+            <div
+                class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center divide-x-0 md:divide-x divide-white/5 divide-x-reverse">
+                <div class="reveal-on-scroll delay-100">
+                    <div class="font-brand text-4xl md:text-5xl text-muted-gold mb-2 font-bold">15+</div>
+                    <div class="text-off-white/60 font-light text-sm">عاماً من الخبرة</div>
+                </div>
+                <div class="reveal-on-scroll delay-200">
+                    <div class="font-brand text-4xl md:text-5xl text-muted-gold mb-2 font-bold">8</div>
+                    <div class="text-off-white/60 font-light text-sm">مشاريع مكتملة</div>
+                </div>
+                <div class="reveal-on-scroll delay-300">
+                    <div class="font-brand text-4xl md:text-5xl text-muted-gold mb-2 font-bold">2BN</div>
+                    <div class="text-off-white/60 font-light text-sm">حجم الاستثمارات</div>
+                </div>
+                <div class="reveal-on-scroll delay-400">
+                    <div class="font-brand text-4xl md:text-5xl text-muted-gold mb-2 font-bold">100%</div>
+                    <div class="text-off-white/60 font-light text-sm">التزام بالتسليم</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Value (New) -->
+    <section id="invest" class="py-24 bg-rich-black relative">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto text-center mb-20 reveal-on-scroll">
+                <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-6">قيمة استثمارية متنامية</h2>
+                <p class="text-off-white/70 font-light leading-relaxed">
+                    نحن نضمن أن كل متر مربع يتم تطويره يحمل قيمة جوهرية تزداد بمرور الوقت، مما يحمي رأس المال ويحقق
+                    عوائد مستدامة.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Grid Item 1 -->
+                <div
+                    class="border border-white/5 p-8 hover:border-muted-gold/40 transition duration-500 bg-[#0c0e0f] reveal-on-scroll delay-100">
+                    <div class="text-muted-gold text-2xl mb-4">01</div>
+                    <h3 class="text-pure-white font-heading text-xl mb-3">حفظ رأس المال</h3>
+                    <p class="text-off-white/60 text-sm leading-relaxed font-light">أصول عقارية صلبة مقاومة للتضخم
+                        والتقلبات الاقتصادية.</p>
+                </div>
+                <!-- Grid Item 2 -->
+                <div
+                    class="border border-white/5 p-8 hover:border-muted-gold/40 transition duration-500 bg-[#0c0e0f] reveal-on-scroll delay-200">
+                    <div class="text-muted-gold text-2xl mb-4">02</div>
+                    <h3 class="text-pure-white font-heading text-xl mb-3">مواقع استراتيجية</h3>
+                    <p class="text-off-white/60 text-sm leading-relaxed font-light">اختيار دقيق للمواقع ذات الندرة
+                        والطلب العالي المستقبلي.</p>
+                </div>
+                <!-- Grid Item 3 -->
+                <div
+                    class="border border-white/5 p-8 hover:border-muted-gold/40 transition duration-500 bg-[#0c0e0f] reveal-on-scroll delay-300">
+                    <div class="text-muted-gold text-2xl mb-4">03</div>
+                    <h3 class="text-pure-white font-heading text-xl mb-3">إدارة محترفة</h3>
+                    <p class="text-off-white/60 text-sm leading-relaxed font-light">خدمات إدارة وتشغيل ما بعد البيع
+                        لضمان جودة الحياة.</p>
+                </div>
+                <!-- Grid Item 4 -->
+                <div
+                    class="border border-white/5 p-8 hover:border-muted-gold/40 transition duration-500 bg-[#0c0e0f] reveal-on-scroll delay-400">
+                    <div class="text-muted-gold text-2xl mb-4">04</div>
+                    <h3 class="text-pure-white font-heading text-xl mb-3">عوائد إيجارية</h3>
+                    <p class="text-off-white/60 text-sm leading-relaxed font-light">تصاميم تلبي احتياجات السوق، مما يضمن
+                        أعلى معدلات إشغال.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Timeline (New) -->
+    <section class="py-24 bg-[#08090A] overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="text-right mb-16 reveal-on-scroll">
+                <span class="text-muted-gold text-sm tracking-wider block mb-2 font-semibold">تاريخنا</span>
+                <h2 class="font-heading text-4xl text-pure-white">مسيرة الإنجاز</h2>
+            </div>
+
+            <div class="relative timeline-line md:pr-12 pr-0">
+                <!-- Timeline Item 1 -->
+                <div
+                    class="relative flex flex-col md:flex-row items-start md:items-center gap-6 mb-16 reveal-on-scroll">
+                    <div
+                        class="absolute right-0 md:right-[50%] transform md:translate-x-1/2 w-4 h-4 bg-muted-gold rounded-full border-4 border-rich-black z-10">
+                    </div>
+                    <div class="w-full md:w-1/2 md:pl-16 text-right md:text-left">
+                        <span class="font-brand text-2xl text-muted-gold">2010</span>
+                    </div>
+                    <div class="w-full md:w-1/2 md:pr-16">
+                        <h3 class="font-heading text-xl text-pure-white mb-2">التأسيس</h3>
+                        <p class="text-off-white/60 text-sm font-light">انطلاق الرؤية وبدء أولى المشاريع السكنية في
+                            القاهرة.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div
+                    class="relative flex flex-col md:flex-row items-start md:items-center gap-6 mb-16 reveal-on-scroll delay-100">
+                    <div
+                        class="absolute right-0 md:right-[50%] transform md:translate-x-1/2 w-4 h-4 bg-muted-gold rounded-full border-4 border-rich-black z-10">
+                    </div>
+                    <div class="w-full md:w-1/2 md:pl-16 text-right md:text-left order-1 md:order-1">
+                        <span class="font-brand text-2xl text-muted-gold">2016</span>
+                    </div>
+                    <div class="w-full md:w-1/2 md:pr-16 order-2 md:order-2">
+                        <h3 class="font-heading text-xl text-pure-white mb-2">التوسع الإقليمي</h3>
+                        <p class="text-off-white/60 text-sm font-light">دخول سوق التطوير الإداري والتجاري بمشاريع
+                            أيقونية.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div
+                    class="relative flex flex-col md:flex-row items-start md:items-center gap-6 reveal-on-scroll delay-200">
+                    <div
+                        class="absolute right-0 md:right-[50%] transform md:translate-x-1/2 w-4 h-4 bg-muted-gold rounded-full border-4 border-rich-black z-10">
+                    </div>
+                    <div class="w-full md:w-1/2 md:pl-16 text-right md:text-left">
+                        <span class="font-brand text-2xl text-muted-gold">2024</span>
+                    </div>
+                    <div class="w-full md:w-1/2 md:pr-16">
+                        <h3 class="font-heading text-xl text-pure-white mb-2">الحقبة الجديدة</h3>
+                        <p class="text-off-white/60 text-sm font-light">إطلاق سلسلة مشاريع المدن الذكية المستدامة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations & Urban Presence (New) -->
+    <section class="py-24 bg-rich-black">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <div class="w-full lg:w-1/3 reveal-on-scroll">
+                    <span class="text-muted-gold text-sm tracking-wider block mb-4 font-semibold">التواجد الحضري</span>
+                    <h2 class="font-heading text-4xl text-pure-white mb-8">نختار مواقعنا بعناية فائقة</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <svg class="w-6 h-6 text-muted-gold mt-1 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                            <div>
+                                <h4 class="text-pure-white font-semibold mb-1">القاهرة الجديدة</h4>
+                                <p class="text-off-white/60 text-sm font-light">قلب التجمع الخامس، بالقرب من المحاور
+                                    الرئيسية.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <svg class="w-6 h-6 text-muted-gold mt-1 flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                            <div>
+                                <h4 class="text-pure-white font-semibold mb-1">الساحل الشمالي</h4>
+                                <p class="text-off-white/60 text-sm font-light">مواقع مختارة في رأس الحكمة والعلمين.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full lg:w-2/3 reveal-on-scroll">
+                    <!-- Abstract Dark Map -->
+                    <div class="relative w-full aspect-[16/9] bg-[#111314] border border-white/5 overflow-hidden group">
+                        <!-- Stylized Map Image -->
+                        <img src="imgs/andrew-neel-1-29wyvvLJA-unsplash.jpg" alt="Cairo Skyline"
+                            class="w-full h-full object-cover opacity-40 mix-blend-screen group-hover:scale-105 transition duration-1000">
+                        <!-- Gold Pins -->
+                        <div
+                            class="absolute top-[40%] right-[30%] w-3 h-3 bg-muted-gold rounded-full shadow-[0_0_15px_#C69C6D] animate-pulse">
+                        </div>
+                        <div
+                            class="absolute top-[35%] right-[25%] w-3 h-3 bg-muted-gold rounded-full shadow-[0_0_15px_#C69C6D] animate-pulse delay-300">
+                        </div>
+                        <div
+                            class="absolute top-[55%] right-[60%] w-3 h-3 bg-muted-gold rounded-full shadow-[0_0_15px_#C69C6D] animate-pulse delay-700">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW ADDED SECTIONS START HERE (Per User Request) -->
+
+    <!-- Added Section: Investment Statement -->
+    <section class="py-24 bg-rich-black border-t border-white/5">
+        <div class="container mx-auto px-6 text-center reveal-on-scroll">
+            <h2 class="font-heading text-4xl md:text-5xl text-pure-white mb-8">استثمر في موقع مضمون</h2>
+            <p class="text-off-white/80 text-xl font-light leading-relaxed max-w-3xl mx-auto mb-10">
+                حيث تلتقي الحركة اليومية بقيمة استثمارية تنمو بثبات.<br>
+                في <span class="font-brand text-muted-gold">Concrete Development</span> نختار المواقع اللي بتحرّك
+                الاستثمار... مش مجرد عناوين.
+            </p>
+            <a href="#contact"
+                class="inline-block bg-muted-gold text-rich-black px-12 py-4 font-semibold hover:shadow-[0_0_20px_rgba(198,156,109,0.3)] transition-all duration-500">
+                احجز وحدتك الآن
+            </a>
+        </div>
+    </section>
+
+    <!-- Added Section: Mega Mall – Prime Location -->
+    <section class="py-24 bg-[#0A0C0D] relative overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row items-center gap-12 reveal-on-scroll">
+                <div class="w-full md:w-1/2">
+                    <div class="img-zoom-container h-[500px] w-full relative border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?q=80&w=2010&auto=format&fit=crop"
+                            alt="Mega Mall Location" class="img-zoom-target w-full h-full object-cover opacity-80">
+                        <div class="absolute inset-0 bg-gradient-to-t from-rich-black via-transparent to-transparent">
+                        </div>
+                        <div class="absolute bottom-6 right-6">
+                            <span class="bg-muted-gold text-rich-black px-4 py-1 text-sm font-bold">Mega Mall</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 text-right">
+                    <span class="text-muted-gold text-sm tracking-wider block mb-4 font-semibold uppercase">موقع
+                        استراتيجي</span>
+                    <h2 class="font-heading text-4xl md:text-5xl text-pure-white mb-6">في قلب المركزية (أ)</h2>
+                    <p class="text-off-white/70 text-lg leading-loose font-light mb-8">
+                        وسط حركة سكنية وخدمية كبيرة، يقع Mega Mall في نقطة التقاء حيوية بالقرب من:
+                    </p>
+                    <ul class="space-y-4 text-off-white/90 font-light mb-8 text-lg">
+                        <li class="flex items-center gap-4 border-b border-white/5 pb-2">
+                            <span class="text-muted-gold">📍</span> البنك الأهلي
+                        </li>
+                        <li class="flex items-center gap-4 border-b border-white/5 pb-2">
+                            <span class="text-muted-gold">📍</span> قصر الثقافة
+                        </li>
+                        <li class="flex items-center gap-4 border-b border-white/5 pb-2">
+                            <span class="text-muted-gold">📍</span> شارع الاستاد
+                        </li>
+                        <li class="flex items-center gap-4 border-b border-white/5 pb-2">
+                            <span class="text-muted-gold">📍</span> شارع جمال عبد الناصر
+                        </li>
+                    </ul>
+                    <div class="p-4 border border-muted-gold/30 bg-muted-gold/5 inline-block">
+                        <p class="text-muted-gold font-heading text-xl">موقع حي = تشغيل أعلى = عائد أوضح</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added Section: Why Location Matters -->
+    <section class="py-20 bg-rich-black border-y border-white/5">
+        <div class="container mx-auto px-6 text-center reveal-on-scroll">
+            <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-6">الموقع الصح بيضمن نجاح أي بزنس</h2>
+            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+                <div class="glass-panel p-8">
+                    <h3 class="text-muted-gold text-xl font-heading mb-4">المعادلة الناجحة</h3>
+                    <p class="text-off-white/80 font-light">في منطقة سكنية + خدمية = أعلى معدل تشغيل واستمرارية.</p>
+                </div>
+                <div class="glass-panel p-8">
+                    <h3 class="text-muted-gold text-xl font-heading mb-4">الميزة التنافسية</h3>
+                    <p class="text-off-white/80 font-light">في Mega Mall موقعك مش بس عنوان، ده وصول أسهل وفرصة نمو أسرع.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added Section: Medical & Administrative Units -->
+    <section class="py-24 bg-[#0A0C0D] relative">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12 reveal-on-scroll">
+                <div class="w-full md:w-1/2 order-2 md:order-1">
+                    <span class="text-muted-gold text-sm tracking-wider block mb-4 font-semibold uppercase">القطاع الطبي
+                        والإداري</span>
+                    <h2 class="font-heading text-4xl text-pure-white mb-6">عيادتك محتاجة مكان يخدمك</h2>
+                    <h3 class="font-heading text-2xl text-off-white/60 mb-8">قبل ما يخدم المرضى</h3>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 flex-shrink-0 bg-white/5 flex items-center justify-center text-muted-gold">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-pure-white text-lg font-heading">موقع حيوي وحركة مستمرة</h4>
+                                <p class="text-off-white/60 text-sm font-light">وصول سهل للمرضى والعملاء على مدار اليوم.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div
+                                class="w-12 h-12 flex-shrink-0 bg-white/5 flex items-center justify-center text-muted-gold">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                        d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="text-pure-white text-lg font-heading">مساحات مدروسة لتجربة مريحة</h4>
+                                <p class="text-off-white/60 text-sm font-light">كل تفصيلة مدروسة علشان تقدم خدمة وجودة
+                                    أعلى.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 order-1 md:order-2">
+                    <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=2070&auto=format&fit=crop"
+                        class="w-full h-[500px] object-cover grayscale-[20%] opacity-90 border border-white/5">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added Section: Commercial & Multi-Use Units -->
+    <section class="py-24 bg-rich-black border-t border-white/5">
+        <div class="container mx-auto px-6 reveal-on-scroll">
+            <div class="text-center mb-16">
+                <span class="text-muted-gold text-sm tracking-wider block mb-4 font-semibold uppercase">القطاع
+                    التجاري</span>
+                <h2 class="font-heading text-4xl text-pure-white mb-6">وحدات تخدم أكتر من نشاط</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group relative overflow-hidden h-[400px]">
+                    <img src="imgs/alex-wong-l5Tzv1alcps-unsplash.jpg"
+                        class="w-full h-full object-cover transition duration-1000 group-hover:scale-110 opacity-70 group-hover:opacity-100">
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-rich-black via-rich-black/80 to-transparent">
+                        <h3 class="text-white font-heading text-2xl mb-2">واجهة حديثة</h3>
+                        <p class="text-off-white/70 text-sm">تصميم يجذب الأنظار ويعزز الهوية البصرية.</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden h-[400px] mt-0 md:-mt-8">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop"
+                        class="w-full h-full object-cover transition duration-1000 group-hover:scale-110 opacity-70 group-hover:opacity-100">
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-rich-black via-rich-black/80 to-transparent">
+                        <h3 class="text-white font-heading text-2xl mb-2">مساحات مدروسة</h3>
+                        <p class="text-off-white/70 text-sm">توزيع ذكي يضمن انسيابية الحركة.</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden h-[400px]">
+                    <img src="imgs/joel-filipe-BwpFvKOqaxk-unsplash.jpg"
+                        class="w-full h-full object-cover transition duration-1000 group-hover:scale-110 opacity-70 group-hover:opacity-100">
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-rich-black via-rich-black/80 to-transparent">
+                        <h3 class="text-white font-heading text-2xl mb-2">هوية قوية</h3>
+                        <p class="text-off-white/70 text-sm">تجربة متكاملة في مشروع واحد.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added Section: Booking & Payment Plans -->
+    <section class="py-20 bg-muted-gold/10 border-y border-muted-gold/20">
+        <div class="container mx-auto px-6 text-center reveal-on-scroll">
+            <h2 class="font-heading text-3xl md:text-4xl text-pure-white mb-10">احجز وحدتك في Mega Mall</h2>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16">
+                <div class="text-center">
+                    <span class="block text-5xl md:text-6xl text-muted-gold font-brand font-bold mb-2">5%</span>
+                    <span class="text-off-white text-lg font-heading">مقدم تعاقد</span>
+                </div>
+                <div class="hidden md:block w-px h-20 bg-white/10"></div>
+                <div class="text-center">
+                    <span class="block text-5xl md:text-6xl text-muted-gold font-brand font-bold mb-2">5</span>
+                    <span class="text-off-white text-lg font-heading">سنوات تقسيط</span>
+                </div>
+            </div>
+            <p class="mt-10 text-xl text-off-white/80 font-light">خطوة واحدة ممكن تغيّر طريقة استثمارك.</p>
+        </div>
+    </section>
+
+    <!-- Added Section: Glory 30 – Integrated Project -->
+    <section class="py-24 bg-rich-black relative">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-16 reveal-on-scroll">
+                <div class="w-full md:w-1/2">
+                    <div class="relative p-10 border border-white/5 bg-[#0A0C0D]">
+                        <span
+                            class="absolute top-0 right-0 bg-muted-gold text-rich-black px-6 py-2 font-bold font-brand text-xl">Glory
+                            30</span>
+                        <h2 class="font-heading text-4xl text-pure-white mt-8 mb-6">مشروع متكامل من CRD</h2>
+                        <p class="text-off-white/70 text-lg leading-loose font-light mb-8">
+                            وحدات تجارية وإدارية تخدم أكثر من نشاط، مصممة لتكون واجهة أعمالك القادمة.
+                        </p>
+                        <div class="flex items-center gap-8 border-t border-white/5 pt-8">
+                            <div>
+                                <span class="block text-3xl text-muted-gold font-brand mb-1">30%</span>
+                                <span class="text-xs text-white">مقدم</span>
+                            </div>
+                            <div class="w-px h-10 bg-white/10"></div>
+                            <div>
+                                <span class="block text-3xl text-muted-gold font-brand mb-1">3</span>
+                                <span class="text-xs text-white">سنوات تقسيط</span>
+                            </div>
+                        </div>
+                        <p class="mt-6 text-muted-gold font-heading text-lg">قيمة واضحة ونمو ثابت.</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop"
+                            class="w-full h-64 object-cover opacity-80 hover:opacity-100 transition duration-700">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop"
+                            class="w-full h-64 object-cover opacity-80 hover:opacity-100 transition duration-700 mt-12">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added Section: Value Growth Statement -->
+    <section class="py-20 bg-[#0A0C0D] border-t border-white/5">
+        <div class="container mx-auto px-6 text-center reveal-on-scroll">
+            <div class="max-w-3xl mx-auto glass-panel p-12 relative overflow-hidden">
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-muted-gold/10 rounded-full blur-3xl"></div>
+                <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-muted-gold/10 rounded-full blur-3xl"></div>
+
+                <h2 class="font-heading text-3xl md:text-4xl text-pure-white leading-relaxed mb-6">
+                    "اختار مكان العائد فيه واضح والقيمة فيه بتزيد"
+                </h2>
+                <div class="w-24 h-1 bg-muted-gold mx-auto mb-6"></div>
+                <p class="text-off-white/80 text-xl font-light">الاستثمار الصح يبدأ بالموقع.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added Section: Contact & Booking CTA -->
+    <section class="py-24 bg-rich-black">
+        <div class="container mx-auto px-6 text-center reveal-on-scroll">
+            <h2 class="font-heading text-5xl md:text-6xl text-pure-white mb-12">احجز وحدتك الآن</h2>
+
+            <div class="flex flex-col md:flex-row justify-center gap-8 mb-12">
+                <a href="tel:19310"
+                    class="flex items-center justify-center gap-4 bg-white/5 hover:bg-white/10 px-8 py-6 border border-white/10 transition-all duration-300 group">
+                    <span class="text-off-white text-lg">Hotline</span>
+                    <span
+                        class="text-3xl font-brand text-muted-gold group-hover:text-white transition-colors">19310</span>
+                </a>
+                <a href="tel:01027712477"
+                    class="flex items-center justify-center gap-4 bg-white/5 hover:bg-white/10 px-8 py-6 border border-white/10 transition-all duration-300 group">
+                    <span class="text-off-white text-lg">Mobile</span>
+                    <span
+                        class="text-3xl font-brand text-muted-gold group-hover:text-white transition-colors">01027712477</span>
+                </a>
+            </div>
+
+            <a href="#contact"
+                class="inline-block bg-muted-gold text-rich-black px-16 py-5 font-bold text-lg hover:bg-warm-beige transition-colors duration-500 rounded-sm">
+                تواصل معنا الآن
+            </a>
+        </div>
+    </section>
+
+    <!-- END ADDED SECTIONS -->
+
+    <!-- Partners (Existing) -->
+    <section class="py-20 bg-rich-black">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-off-white/40 text-sm tracking-widest uppercase mb-12 reveal-on-scroll">شركاء النجاح</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12 items-center opacity-60 reveal-on-scroll">
+                <!-- Placeholder Logos using Text for elegance as no specific images -->
+                <div class="text-2xl font-brand text-off-white/50">ARCHPLAN</div>
+                <div class="text-2xl font-brand text-off-white/50">SOLIDBASE</div>
+                <div class="text-2xl font-brand text-off-white/50">LUXINTERIORS</div>
+                <div class="text-2xl font-brand text-off-white/50">URBANICS</div>
+                <div class="text-2xl font-brand text-off-white/50 hidden lg:block">ECOBUILD</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Showcase (New - Multi-Video) -->
+    <section id="video-showcase" class="py-24 bg-rich-black border-t border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <span class="text-muted-gold text-sm tracking-wider block mb-2 font-semibold">بصمة معمارية</span>
+                <h2 class="font-heading text-4xl text-pure-white mb-4">روعة التنفيذ في لقطات</h2>
+                <p class="text-off-white/70 font-light max-w-2xl mx-auto">
+                    نشاط مع مهارة، تصميم مع متانة. شاهد كيف نحوّل المخططات الهندسية إلى واقع ملموس.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal-on-scroll">
+                <!-- Video 1 -->
+                <div class="reveal-on-scroll overflow-hidden rounded-sm border border-white/5 bg-[#0A0C0D] group">
+                    <div class="aspect-video relative overflow-hidden">
+                        <video
+                            class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-700"
+                            controls playsinline muted loop preload="auto">
+                            <source
+                                src="imgs/AQMEJONCQ9YoMU6H53vPqDt0htj579q4I_HRhB12ZI5y45Bb9nXAUCICCZp-nJNehin_SosvsPzAXINp-PFRoJTO9T8O4U49faI.mp4"
+                                type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-white font-heading text-lg">إبداع التصميم</h3>
+                        <p class="text-muted-gold text-sm">التجمع الخامس</p>
+                    </div>
+                </div>
+
+                <!-- Video 2 -->
+                <div
+                    class="reveal-on-scroll overflow-hidden rounded-sm border border-white/5 bg-[#0A0C0D] group delay-100">
+                    <div class="aspect-video relative overflow-hidden">
+                        <video
+                            class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-700"
+                            controls playsinline muted loop preload="auto">
+                            <source
+                                src="imgs/AQMzIQkBY_m8bJKbP5xnVi6tc8XlZMf0Q8lEf_wVv5XUDy-YOfcjP4d3P64m_yqiJ_P3PtltXQvkpQVCmk0xwfsNeg8flqLI7aOWsGc.mp4"
+                                type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-white font-heading text-lg">دقة التنفيذ</h3>
+                        <p class="text-muted-gold text-sm">حي المال والأعمال</p>
+                    </div>
+                </div>
+
+                <!-- Video 3 -->
+                <div
+                    class="reveal-on-scroll overflow-hidden rounded-sm border border-white/5 bg-[#0A0C0D] group delay-200">
+                    <div class="aspect-video relative overflow-hidden">
+                        <video
+                            class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-700"
+                            controls playsinline muted loop preload="auto">
+                            <source
+                                src="imgs/AQOC0lz96cQmWWGSE3qY1Nf0EvOOG4LVP8s6hzAM0SxduR9ggZ22IIMP5dLS2t1S_TKNwwC7BNGXEjx63iP5byJf5EiMI8jjrTc.mp4"
+                                type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-white font-heading text-lg">رؤية أيقونية</h3>
+                        <p class="text-muted-gold text-sm">دمياط الجديدة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media & Updates (Existing) -->
+    <section id="updates" class="py-24 bg-[#08090A] border-y border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-between items-end mb-12 reveal-on-scroll">
+                <h2 class="font-heading text-3xl text-pure-white">المركز الإعلامي</h2>
+                <a href="#" class="text-sm text-muted-gold hover:text-white transition-colors">عرض الكل</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Article 1 -->
+                <article class="group cursor-pointer reveal-on-scroll delay-100">
+                    <div class="aspect-[4/3] overflow-hidden mb-6 bg-rich-black border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070&auto=format&fit=crop"
+                            class="w-full h-full object-cover transition duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                    </div>
+                    <span class="text-muted-gold text-xs tracking-wider mb-2 block">أكتوبر 2024</span>
+                    <h3
+                        class="text-pure-white font-heading text-xl leading-snug group-hover:text-muted-gold transition-colors">
+                        إطلاق المرحلة الثانية من مشروع أونيكس</h3>
+                </article>
+                <!-- Article 2 -->
+                <article class="group cursor-pointer reveal-on-scroll delay-200">
+                    <div class="aspect-[4/3] overflow-hidden mb-6 bg-rich-black border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=2070&auto=format&fit=crop"
+                            class="w-full h-full object-cover transition duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                    </div>
+                    <span class="text-muted-gold text-xs tracking-wider mb-2 block">سبتمبر 2024</span>
+                    <h3
+                        class="text-pure-white font-heading text-xl leading-snug group-hover:text-muted-gold transition-colors">
+                        كونكريت تفوز بجائزة التميز المعماري</h3>
+                </article>
+                <!-- Article 3 -->
+                <article class="group cursor-pointer reveal-on-scroll delay-300">
+                    <div class="aspect-[4/3] overflow-hidden mb-6 bg-rich-black border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop"
+                            class="w-full h-full object-cover transition duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                    </div>
+                    <span class="text-muted-gold text-xs tracking-wider mb-2 block">أغسطس 2024</span>
+                    <h3
+                        class="text-pure-white font-heading text-xl leading-snug group-hover:text-muted-gold transition-colors">
+                        تقرير الاستدامة السنوي للعام الحالي</h3>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Experience (Existing) -->
+    <section id="contact" class="py-32 relative flex items-center justify-center overflow-hidden bg-rich-black">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-[0.03]">
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row gap-16">
+                <!-- Text Info -->
+                <div class="w-full lg:w-1/2 reveal-on-scroll">
+                    <h2 class="font-heading text-4xl md:text-5xl text-pure-white mb-6 leading-tight">
+                        ابدأ رحلة التملك
+                    </h2>
+                    <p class="text-off-white/60 text-lg mb-12 max-w-md font-light">
+                        املأ النموذج وسيقوم أحد مستشارينا الخاصين بالتواصل معك لمناقشة فرصك الاستثمارية بدقة وخصوصية
+                        تامة.
+                    </p>
+
+                    <div class="space-y-8">
+                        <div>
+                            <span class="block text-muted-gold text-sm mb-1">المكتب الرئيسي</span>
+                            <p class="text-pure-white font-light">مبنى كونكريت، التجمع الخامس، القاهرة</p>
+                        </div>
+                        <div>
+                            <span class="block text-muted-gold text-sm mb-1">اتصل بنا</span>
+                            <p class="text-pure-white font-light font-brand">+20 2 2567 8900</p>
+                        </div>
+                        <div>
+                            <span class="block text-muted-gold text-sm mb-1">البريد الإلكتروني</span>
+                            <p class="text-pure-white font-light font-brand">inquiry@concrete.dev</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="w-full lg:w-1/2 reveal-on-scroll delay-200">
+                    <form class="glass-panel p-10 space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="space-y-2">
+                                <label class="text-xs text-off-white/50 block">الاسم الكامل</label>
+                                <input type="text" class="w-full p-4 text-white form-input rounded-sm" placeholder="">
+                            </div>
+                            <div class="space-y-2">
+                                <label class="text-xs text-off-white/50 block">رقم الهاتف</label>
+                                <input type="tel" class="w-full p-4 text-white form-input rounded-sm text-right"
+                                    dir="ltr" placeholder="+20">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs text-off-white/50 block">البريد الإلكتروني</label>
+                            <input type="email" class="w-full p-4 text-white form-input rounded-sm" placeholder="">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs text-off-white/50 block">نوع الاستفسار</label>
+                            <select class="w-full p-4 text-white form-input rounded-sm bg-transparent appearance-none">
+                                <option class="bg-rich-black text-gray-400">اختر نوع الوحدة...</option>
+                                <option class="bg-rich-black">سكني فاخر</option>
+                                <option class="bg-rich-black">تجاري / إداري</option>
+                                <option class="bg-rich-black">فرص استثمارية</option>
+                            </select>
+                        </div>
+                        <button type="button"
+                            class="w-full bg-muted-gold text-rich-black py-4 font-semibold text-lg hover:bg-warm-beige transition-all duration-500 rounded-sm mt-4">
+                            إرسال الطلب
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-16 border-t border-white/5">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-10">
+
+                <!-- Brand Info -->
+                <div class="text-center md:text-right">
+                    <h3 class="font-brand text-2xl text-pure-white mb-4 tracking-widest">Concrete Development</h3>
+                    <p class="text-off-white/40 text-sm max-w-xs mx-auto md:mx-0 leading-relaxed">
+                        معايير جديدة للتطوير العقاري الفاخر.<br>
+                        القاهرة - دبي - لندن
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="flex gap-12 text-sm">
+                    <div class="flex flex-col gap-4 text-off-white/60 text-right">
+                        <span class="text-muted-gold font-semibold mb-2">الشركة</span>
+                        <a href="#" class="hover:text-white transition-colors">عن الشركة</a>
+                        <a href="#" class="hover:text-white transition-colors">المشاريع</a>
+                        <a href="#" class="hover:text-white transition-colors">الأخبار</a>
+                    </div>
+                    <div class="flex flex-col gap-4 text-off-white/60 text-right">
+                        <span class="text-muted-gold font-semibold mb-2">قانوني</span>
+                        <a href="#" class="hover:text-white transition-colors">الخصوصية</a>
+                        <a href="#" class="hover:text-white transition-colors">الشروط</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div
+                class="mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-xs text-off-white/30">
+                <p>&copy; 2024 Concrete Development. جميع الحقوق محفوظة.</p>
+                <p class="mt-2 md:mt-0 font-brand">Designed for Luxury.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
